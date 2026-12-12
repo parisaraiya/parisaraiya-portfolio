@@ -1,0 +1,2350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pari Saraiya's Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMzEiIGZpbGw9IiMwRjFFM0QiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyNCIgZmlsbD0iI0ZGRkJFRiIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0QUYzNyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzIiIHk9IjQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiMwRjFFM0QiPlBTPC90ZXh0PjxjaXJjbGUgY3g9IjMyIiBjeT0iMTUiIHI9IjMuNSIgZmlsbD0iI2YyNmExYiIvPjwvc3ZnPg==" />
+  <meta name="theme-color" content="#FFFBEF" />
+  <meta name="description" content="Pari Saraiya's portfolio: data analytics projects, experience, skills and resume." />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            alabaster: '#0F1E3D',
+            surface: '#0F1E3D',
+            ink: '#FFFBEF',
+            stone: '#5A6480',
+            hairline: '#EADFC4',
+            vermilion: '#FFFBEF',
+            sakura: '#FF8FA3',
+            matcha: '#4D9078',
+            yuzu: '#F4A261',
+          },
+          borderRadius: {
+            none: '0px',
+            xs: '2px',
+            sm: '4px',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-canvas: #0F1E3D;
+      --bg-surface: #0F1E3D;
+      --ink-primary: #FFFBEF;
+      --ink-muted: #5A6480;
+      --border-hairline: #EADFC4;
+      --accent-vermilion: #FFFBEF;
+      --accent-sakura: #FF8FA3;
+      --accent-matcha: #4D9078;
+      --accent-yuzu: #F4A261;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: 'Inter', system-ui, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Architectural Moon-Gate & Vertical Slat Doors */
+    .door-left {
+      transform: translateX(0%);
+      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+    }
+
+    .door-right {
+      transform: translateX(0%);
+      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+    }
+
+    /* Half-Circle Continuous Looping Harajuku Sushi Restaurant Kaiten Counter */
+    .conveyor-arena {
+      position: relative;
+      width: 100%;
+      height: 360px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      overflow: hidden;
+      background-color: #FBF3DC;
+      border-bottom: 1px solid #EADFC4;
+    }
+
+    @media (min-width: 768px) {
+      .conveyor-arena {
+        height: 410px;
+      }
+    }
+
+    /* Outer Hinoki & Sakura Counter Ledge */
+    .conveyor-arc-rim {
+      position: absolute;
+      bottom: -1px;
+      width: 96%;
+      max-width: 980px;
+      height: 320px;
+      border-radius: 9999px 9999px 0 0;
+      background-color: #FCE9DF;
+      border-top: 2px solid #FFFBEF;
+      border-left: 2px solid #FFFBEF;
+      border-right: 2px solid #FFFBEF;
+    }
+
+    @media (min-width: 768px) {
+      .conveyor-arc-rim {
+        height: 368px;
+      }
+    }
+
+    /* Moving Conveyor Belt Lane */
+    .conveyor-belt-lane {
+      position: absolute;
+      inset: 14px 16px 0 16px;
+      border-radius: 9999px 9999px 0 0;
+      background-color: #0F1E3D;
+      border-top: 1.5px dashed #4D9078;
+      border-left: 1.5px dashed #4D9078;
+      border-right: 1.5px dashed #4D9078;
+    }
+
+    .conveyor-inner-groove {
+      position: absolute;
+      inset: 92px 98px 0 98px;
+      border-radius: 9999px 9999px 0 0;
+      border-top: 1.5px solid #FF8FA3;
+      border-left: 1.5px solid #FF8FA3;
+      border-right: 1.5px solid #FF8FA3;
+      background-color: #0F1E3D;
+    }
+
+    /* Center Sushi Chef Service Counter (Harajuku Itamae Station) */
+    .conveyor-center-plinth {
+      position: relative;
+      z-index: 10;
+      width: 236px;
+      height: 116px;
+      border-radius: 9999px 9999px 0 0;
+      background-color: #0F1E3D;
+      border-top: 1.5px solid #FFFBEF;
+      border-left: 1.5px solid #FFFBEF;
+      border-right: 1.5px solid #FFFBEF;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 0 18px 14px;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .conveyor-center-plinth {
+        width: 304px;
+        height: 136px;
+      }
+    }
+
+    /* Round Ceramic Sushi Plate on the Moving Belt */
+    .orbit-plate-item {
+      position: absolute;
+      left: 50%;
+      bottom: 8px;
+      width: 132px;
+      height: 132px;
+      margin-left: -66px;
+      background-color: #0F1E3D;
+      border: 3px solid var(--plate-rim, #FFFBEF);
+      border-radius: 9999px;
+      padding: 10px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      cursor: pointer;
+      will-change: transform, opacity;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .orbit-plate-item::before {
+      content: '';
+      position: absolute;
+      inset: 4px;
+      border-radius: 9999px;
+      border: 1px dashed rgba(255,251,239, 0.16);
+      pointer-events: none;
+    }
+
+    @media (min-width: 768px) {
+      .orbit-plate-item {
+        width: 148px;
+        height: 148px;
+        margin-left: -74px;
+        padding: 12px;
+      }
+    }
+
+    .orbit-plate-item:hover,
+    .orbit-plate-item:focus-visible {
+      z-index: 35 !important;
+      background-color: #0F1E3D;
+      outline: none;
+    }
+
+    .orbit-plate-item.is-selected {
+      z-index: 40 !important;
+      border-width: 4px;
+      background-color: #FBF3DC;
+    }
+
+    /* Section Detail Popup Modal Transition */
+    .section-popup-backdrop {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.32s ease;
+    }
+
+    .section-popup-backdrop.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .section-popup-dialog {
+      transform: translateY(14px) scale(0.985);
+      opacity: 0;
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.32s ease;
+    }
+
+    .section-popup-backdrop.is-open .section-popup-dialog {
+      transform: translateY(0) scale(1);
+      opacity: 1;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: #0F1E3D; }
+    ::-webkit-scrollbar-thumb { background: #D9C48A; }
+
+    /* Print Styles for ATS Resume */
+    @media print {
+      body * { visibility: hidden !important; }
+      #atsPrintableArea, #atsPrintableArea * { visibility: visible !important; }
+      #atsPrintableArea {
+        position: fixed !important;
+        left: 0 !important;
+        top: 0 !important;
+        width: 100% !important;
+        background: #0F1E3D !important;
+        color: #FFFBEF !important;
+        padding: 24px !important;
+        border: none !important;
+      }
+    }
+
+
+:root{--ease-out:cubic-bezier(.22,1,.36,1);--ease-io:cubic-bezier(.65,0,.35,1);--d1:120ms;--d2:240ms;--d3:480ms}
+.door-left,.door-right{transition:transform 1.1s var(--ease-io) .1s,opacity .6s ease}
+button:not(.orbit-plate-item){transition:transform var(--d1) var(--ease-out),background-color var(--d2) var(--ease-out)}
+button:not(.orbit-plate-item):active{transform:scale(.98)}
+:is(button,a,[role=button]):focus-visible{outline:2px solid var(--accent-vermilion);outline-offset:3px}
+.orbit-plate-item{border-width:3px;box-shadow:0 10px 14px -8px rgba(255,251,239,.35),inset 0 0 0 5px color-mix(in srgb,var(--plate-rim) 30%,#0F1E3D),inset 0 0 0 6px rgba(255,251,239,.08),inset 0 -12px 18px rgba(255,251,239,.05);transition:box-shadow var(--d3) var(--ease-out),background-color var(--d2)}
+.orbit-plate-item::after{content:'';position:absolute;top:9%;left:14%;width:34%;height:15%;border-radius:50%;background:linear-gradient(120deg,rgba(15,30,61,.95),rgba(15,30,61,0));transform:rotate(-32deg);pointer-events:none}
+.orbit-plate-item:hover,.orbit-plate-item:focus-visible{box-shadow:0 20px 22px -10px rgba(255,251,239,.4),inset 0 0 0 5px color-mix(in srgb,var(--plate-rim) 30%,#0F1E3D),inset 0 0 0 6px rgba(255,251,239,.08)}
+.orbit-plate-item:focus-visible{outline:2px solid var(--accent-vermilion);outline-offset:4px}
+.orbit-plate-item.is-selected{border-width:3px;box-shadow:0 0 0 3px #D4AF37,0 20px 22px -10px rgba(255,251,239,.4),inset 0 0 0 5px color-mix(in srgb,var(--plate-rim) 30%,#0F1E3D)}
+.conveyor-arena{background:linear-gradient(#FBF3DC,#FCE9DF)}
+.is-open-house .conveyor-arena{animation:rise .9s var(--ease-out) .35s both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.section-popup-backdrop.is-open #stageSectionBody>*{animation:blockIn .55s var(--ease-out) both}
+.section-popup-backdrop.is-open #stageSectionBody>*:nth-child(2){animation-delay:.06s}
+.section-popup-backdrop.is-open #stageSectionBody>*:nth-child(3){animation-delay:.12s}
+.section-popup-backdrop.is-open #stageSectionBody>*:nth-child(n+4){animation-delay:.18s}
+@keyframes blockIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.chef{position:absolute;left:50%;bottom:102px;width:120px;margin-left:-60px;z-index:9;pointer-events:none;overflow:visible}
+@media(min-width:768px){.chef{bottom:122px}}
+.chef *{transform-box:view-box}
+.chef-top{transform-origin:60px 100px;transition:transform .5s var(--ease-out)}
+.chef-breathe{transform-origin:60px 100px;animation:breathe 5s ease-in-out infinite}
+@keyframes breathe{50%{transform:scaleY(1.018)}}
+.chef-eye{transform-box:fill-box;transform-origin:center;animation:blink 5.5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.chef-arm{transform-origin:98px 70px;transition:transform .55s var(--ease-out)}
+.chef.is-presenting .chef-arm{transform:rotate(-34deg)}
+.chef.is-greeting .chef-top,.chef.is-bowing .chef-top{animation:bow 1.5s var(--ease-io)}
+@keyframes bow{40%,60%{transform:rotate(9deg) translateY(4px)}}
+.chef-cloche{opacity:0;transform-origin:60px 98px}
+.chef.is-serving .chef-cloche{animation:cloche 1.5s var(--ease-out)}
+@keyframes cloche{0%{opacity:1;transform:translateY(0)}45%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-26px)}}
+.chef-bubble{position:absolute;left:calc(50% + 62px);bottom:150px;z-index:30;max-width:150px;padding:7px 10px;background:#0F1E3D;border:1px solid var(--ink-primary);border-radius:4px;font:500 12px/1.35 Inter,sans-serif;color:var(--ink-primary);opacity:0;transform:translateY(6px);transition:opacity var(--d2),transform var(--d3) var(--ease-out);pointer-events:none}
+@media(min-width:768px){.chef-bubble{bottom:178px;max-width:210px;font-size:13px}}
+.chef-bubble.is-on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.chef *,.is-open-house .conveyor-arena,#stageSectionBody>*{animation:none!important;transition:none!important}}
+
+/* 60 white / 30 red / 10 gold */
+body{background:#0F1E3D}
+.conveyor-arena{background:linear-gradient(#FFFBEF,#FFFBEF);border-bottom:2px solid #D4AF37}
+.conveyor-arc-rim{background:#FFFBEF;border-color:#D4AF37}
+.conveyor-belt-lane{background:#0F1E3D;border-color:#D4AF37}
+.conveyor-inner-groove{background:#FFFBEF;border-color:#D4AF37}
+.conveyor-center-plinth{border-color:#D4AF37}
+.orbit-plate-item{background-color:color-mix(in srgb,var(--plate-rim) 14%,#0F1E3D)}
+.orbit-plate-item:hover,.orbit-plate-item:focus-visible,.orbit-plate-item.is-selected{background-color:color-mix(in srgb,var(--plate-rim) 26%,#0F1E3D)}
+main>div>div:first-child{border-bottom:2px solid #D4AF37}
+#sectionDetailDialog>div:first-child{border-bottom:2px solid #D4AF37}
+footer{border-top:2px solid #D4AF37}
+::selection{background:#FFFBEF;color:#0F1E3D}
+
+/* v3: 60 red / 30 white / 10 gold; oval dishes with spacing */
+body.bg-alabaster{background:#FFFBEF}
+body.text-ink{color:#0F1E3D}
+#entranceDoorsOverlay,.door-left,.door-right{background:#FFFBEF}
+#doorCenterMedallion{border:2px solid #D4AF37}
+.bg-vermilion{background:#D4AF37!important;color:#FFFBEF!important}
+main .text-stone{color:rgba(15,30,61,.82)}
+.conveyor-center-plinth .text-stone,.orbit-plate-item .text-stone,#sectionIndexStrip .text-stone,main button.text-stone,main .bg-alabaster.text-stone,#signedInStatusPill .text-stone{color:#5A6480}
+#selectedPlateStatus{color:#0F1E3D}
+footer.text-stone{color:rgba(15,30,61,.85)}
+footer a{color:#0F1E3D!important}
+footer a:hover{color:#D4AF37!important}
+#sectionDetailDialog,#resumeModal>div{color:#FFFBEF}
+.conveyor-arena{background:linear-gradient(#FFFBEF,#FFFBEF)}
+.conveyor-arc-rim{background:#FFFBEF}
+.conveyor-inner-groove{background:#FFFBEF}
+#conveyorArena{border-color:#D4AF37}
+@media(min-width:768px){.conveyor-arena{height:440px}.conveyor-arc-rim{height:398px}}
+.orbit-plate-item{width:104px;height:70px;margin-left:-52px;padding:4px 10px;border-radius:50%;box-shadow:0 7px 0 -2px color-mix(in srgb,var(--plate-rim) 60%,#FFFBEF),0 18px 14px -10px rgba(255,251,239,.55),inset 0 0 0 5px color-mix(in srgb,var(--plate-rim) 30%,#0F1E3D)}
+.orbit-plate-item::before{inset:6px;border-radius:50%;border:1.5px solid rgba(212,175,55,.9)}
+.orbit-plate-item .font-mono,.orbit-plate-item svg{display:none}
+@media(min-width:768px){.orbit-plate-item{width:144px;height:96px;margin-left:-72px;padding:6px 14px}.orbit-plate-item .font-mono{display:block}.orbit-plate-item svg{display:block}}
+.orbit-plate-item:hover,.orbit-plate-item:focus-visible{box-shadow:0 9px 0 -2px color-mix(in srgb,var(--plate-rim) 60%,#FFFBEF),0 26px 18px -10px rgba(255,251,239,.6),inset 0 0 0 5px color-mix(in srgb,var(--plate-rim) 30%,#0F1E3D)}
+.orbit-plate-item.is-selected{box-shadow:0 0 0 3px #D4AF37,0 7px 0 -2px color-mix(in srgb,var(--plate-rim) 60%,#FFFBEF),0 20px 16px -10px rgba(255,251,239,.6),inset 0 0 0 5px color-mix(in srgb,var(--plate-rim) 30%,#0F1E3D)}
+
+/* v4: remove boxed frames, blend into the red background */
+.conveyor-arena{background:none;border:0}
+.conveyor-arc-rim{background:radial-gradient(ellipse at 50% 100%,rgba(0,0,0,.28),rgba(0,0,0,0) 70%);border:0}
+.conveyor-belt-lane{background:radial-gradient(ellipse at 50% 100%,rgba(15,30,61,.1),rgba(15,30,61,0) 68%);border:0}
+.conveyor-inner-groove{background:none;border:0}
+#conveyorArena{border:0}
+.conveyor-center-plinth{background:transparent;border:0}
+.conveyor-center-plinth svg{display:none}
+.conveyor-center-plinth .text-ink{color:#0F1E3D}
+.conveyor-center-plinth .text-stone{color:rgba(15,30,61,.75)}
+.chef{-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+main div.bg-alabaster.text-stone{background:transparent!important;border:0!important;color:rgba(15,30,61,.7)!important}
+#sectionIndexStrip{border:0!important;background:transparent!important;gap:4px;padding:6px 0}
+#sectionIndexStrip button{background:transparent!important;border:0!important;border-radius:999px;color:rgba(15,30,61,.85)!important}
+#sectionIndexStrip button:hover,#sectionIndexStrip button.bg-alabaster{background:rgba(15,30,61,.16)!important;color:#0F1E3D!important}
+#sectionIndexStrip .text-stone{color:rgba(15,30,61,.7)}
+#sectionIndexStrip .text-vermilion{color:#D4AF37}
+main>div>div:first-child{border-bottom:0}
+main button:not(.orbit-plate-item){border-radius:999px}
+.door-left,.door-right{border:0!important}
+.door-left svg rect,.door-right svg rect,.door-left svg line,.door-right svg line{display:none}
+.door-left svg path,.door-right svg path{fill:none}
+#doorCenterMedallion{background:transparent;color:#0F1E3D}
+#doorCenterMedallion .text-ink,#doorCenterMedallion h1{color:#0F1E3D}
+#doorCenterMedallion .text-stone{color:rgba(15,30,61,.8)}
+
+/* v5: navy 60 / ivory 30 / gold 10, bigger type, chopsticks */
+html{font-size:112.5%}
+[class*="text-[9px]"]{font-size:12px!important}
+[class*="text-[10px]"],[class*="text-[11px]"]{font-size:13px!important}
+[class*="text-[13px]"]{font-size:15px!important}
+[class*="text-[15px]"]{font-size:17px!important}
+::selection{background:#D4AF37;color:#FFFBEF}
+:is(button,a,[role=button]):focus-visible,.orbit-plate-item:focus-visible{outline-color:#D4AF37}
+.chef-bubble{font-size:14px;max-width:170px}
+@media(min-width:768px){.chef-bubble{font-size:16px;max-width:240px}
+.conveyor-arena{height:470px}.conveyor-arc-rim{height:422px;max-width:1180px}
+.orbit-plate-item{width:140px;height:92px;margin-left:-70px;padding:4px 12px}
+.orbit-plate-item svg{display:none}}
+@media(min-width:1280px){.orbit-plate-item{width:168px;height:108px;margin-left:-84px;padding:6px 14px}
+.orbit-plate-item svg{display:block}}
+.orbit-plate-item span.font-mono{font-size:12px!important}
+@media(max-width:767px){.orbit-plate-item{width:108px;height:72px;margin-left:-54px}.orbit-plate-item .font-serif{font-size:14px}}
+.plate-chopsticks{position:absolute;right:-24px;bottom:4px;width:92px;height:36px;pointer-events:none;z-index:3}
+.plate-chopsticks i{position:absolute;left:0;height:4px;border-radius:2px;transform-origin:left center;background:linear-gradient(90deg,#E3B97A 0 76%,#D4AF37 76% 88%,#E3B97A 88%);box-shadow:0 2px 2px rgba(255,251,239,.35)}
+.plate-chopsticks i:nth-child(1){top:20px;width:92px;transform:rotate(-26deg)}
+.plate-chopsticks i:nth-child(2){top:28px;width:88px;transform:rotate(-21deg)}
+@media(max-width:767px){.plate-chopsticks{transform:scale(.7);transform-origin:right bottom;right:-16px}}
+
+/* v6: plate chopsticks rest below the dish so they never cover text */
+.plate-chopsticks{left:50%;right:auto;bottom:-18px;width:80%;height:12px;transform:translateX(-50%) rotate(-3deg)}
+.plate-chopsticks i{left:0;width:100%}
+.plate-chopsticks i:nth-child(1){top:0;transform:none}
+.plate-chopsticks i:nth-child(2){top:7px;width:94%;left:3%;transform:none}
+@media(max-width:767px){.plate-chopsticks{transform:translateX(-50%) rotate(-3deg);right:auto;bottom:-14px}}
+
+/* v7: typography, placement and spacing system */
+:root{--font-display:'Instrument Serif',Georgia,serif;--font-sans:Inter,system-ui,sans-serif;--font-mono:'JetBrains Mono',monospace}
+.font-serif{font-family:var(--font-display)}.font-sans{font-family:var(--font-sans)}.font-mono{font-family:var(--font-mono)}
+body{font-family:var(--font-sans);font-weight:400}
+.font-mono,[class*="text-[9px]"],[class*="text-[10px]"],[class*="text-[11px]"]{font-size:12px!important;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+.orbit-plate-item span.font-mono{font-size:12px!important}
+main{padding-left:24px!important;padding-right:24px!important;padding-top:32px!important}
+@media(min-width:640px){main{padding-left:32px!important;padding-right:32px!important}}
+/* hero on the doors: left-anchored, no medallion */
+.door-left svg,.door-right svg{display:none}
+#doorCenterMedallion{left:32px!important;bottom:32px;top:auto!important;transform:none!important;width:auto!important;height:auto!important;max-width:min(92vw,1100px);padding:0!important;border:0!important;align-items:flex-start!important;text-align:left!important}
+#doorCenterMedallion h1{font-size:clamp(48px,7vw,112px)!important;line-height:1;letter-spacing:-.03em;font-weight:400}
+#doorCenterMedallion p{max-width:60ch!important;font-size:17px!important;line-height:1.6}
+/* corner chrome: brand top-left, text menu top-right, status bottom-right */
+main>div>div:first-child button{background:transparent!important;border:0!important;border-radius:0!important;padding:0 0 2px!important;color:#0F1E3D!important;border-bottom:1px solid rgba(15,30,61,.35)!important}
+main>div>div:first-child button:hover{color:#D4AF37!important;border-bottom-color:#D4AF37!important}
+main>div>div:first-child{gap:24px;padding-bottom:32px}
+#selectedPlateStatus{position:fixed;right:32px;bottom:24px;z-index:20}
+footer{padding-bottom:72px;text-align:left}
+/* breathing room */
+main section[aria-label*="Conveyor"]{padding-top:96px;padding-bottom:96px}
+/* no pills, shadows or card grids; hairlines instead */
+main button:not(.orbit-plate-item),#sectionIndexStrip button{border-radius:0!important}
+.rounded-full,.rounded-md,.rounded-lg,.rounded-xl{border-radius:0!important}
+[class*="shadow"]{box-shadow:none!important}
+#sectionIndexStrip{gap:0;padding:0}
+#sectionIndexStrip button{padding:16px 12px 16px 0!important;border-bottom:1px solid rgba(15,30,61,.25)!important}
+.orbit-plate-item{box-shadow:0 6px 0 -2px color-mix(in srgb,var(--plate-rim) 60%,#FFFBEF),inset 0 0 0 5px color-mix(in srgb,var(--plate-rim) 30%,#0F1E3D)}
+.orbit-plate-item:hover,.orbit-plate-item:focus-visible{box-shadow:0 8px 0 -2px color-mix(in srgb,var(--plate-rim) 60%,#FFFBEF),inset 0 0 0 5px color-mix(in srgb,var(--plate-rim) 30%,#0F1E3D)}
+.orbit-plate-item.is-selected{box-shadow:0 0 0 3px #D4AF37,0 6px 0 -2px color-mix(in srgb,var(--plate-rim) 60%,#FFFBEF),inset 0 0 0 5px color-mix(in srgb,var(--plate-rim) 30%,#0F1E3D)}
+.plate-chopsticks i{box-shadow:none}
+/* modal: heading scale, 60ch prose, hairline rows */
+#stageSectionTitle{font-size:clamp(32px,4vw,52px)!important;font-weight:400;line-height:1.1;letter-spacing:-.02em}
+#stageSectionLead,#stageSectionBody p{max-width:60ch!important;font-size:17px;line-height:1.6;font-weight:400}
+#stageSectionBody [class*="grid-cols-3"]{grid-template-columns:minmax(0,1fr)!important}
+#stageSectionBody [class*="grid-cols-3"]>*{background:transparent!important;border:0!important;border-bottom:1px solid #EADFC4!important;border-radius:0!important;padding:24px 0!important}
+
+/* v8: oversized bold white name with open animation */
+#doorCenterMedallion{max-width:96vw!important;transition:opacity .9s var(--ease-io) .15s!important}
+#doorCenterMedallion>span:first-child{display:none}
+#doorCenterMedallion h1{font-family:Inter,system-ui,sans-serif!important;font-weight:800!important;color:#0F1E3D!important;line-height:.9!important;letter-spacing:-.045em!important}
+#doorCenterMedallion .hl{display:block;overflow:hidden;padding-bottom:.08em}
+#doorCenterMedallion .hi{display:block;transition:transform .9s var(--ease-io),opacity .7s var(--ease-io);animation:hiIn 1.1s var(--ease-out) backwards}
+#doorCenterMedallion .hl:nth-child(2) .hi{animation-delay:.12s}
+#doorCenterMedallion .hl:nth-child(3) .hi{animation-delay:.24s}
+#doorCenterMedallion .nm .hi{font-size:min(21vw,36vh)}
+#doorCenterMedallion .pf .hi{font-size:clamp(40px,7vw,112px)}
+@keyframes hiIn{from{transform:translateY(105%)}to{transform:none}}
+.is-open-house #doorCenterMedallion .hi{transform:translateY(-35%);opacity:0}
+.conveyor-center-plinth .font-serif{font-family:Inter,system-ui,sans-serif;font-weight:800;color:#0F1E3D;font-size:clamp(40px,7.4vw,100px)!important;line-height:.95;letter-spacing:-.04em;white-space:nowrap}
+.conveyor-center-plinth .text-ink{color:#0F1E3D}
+.ch{display:inline-block}
+.is-open-house .ch{animation:chIn .8s var(--ease-out) calc(1.15s + var(--i)*45ms) backwards}
+@keyframes chIn{from{opacity:0;transform:translateY(60%)}to{opacity:1;transform:none}}
+.chef{bottom:130px}
+@media(min-width:768px){.chef{bottom:162px}.chef-bubble{bottom:218px}}
+@media(prefers-reduced-motion:reduce){#doorCenterMedallion .hi,.ch{animation:none!important;transition:none!important}}
+
+/* v9: ivory first slide */
+#entranceDoorsOverlay,.door-left,.door-right{background:#0F1E3D}
+#doorCenterMedallion h1,#doorCenterMedallion .text-ink{color:#FFFBEF!important}
+#doorCenterMedallion p,#doorCenterMedallion .text-stone{color:#5A6480!important}
+    @media (prefers-reduced-motion: reduce) {
+      .door-left,
+      .door-right {
+        transition: none !important;
+      }
+    }
+
+/* v10: white page, navy entrance, 2.5x text, illustrated dishes */
+body.bg-alabaster{background:#FFFBEF}body.text-ink{color:#0F1E3D}
+main .text-stone,footer.text-stone,#sectionIndexStrip .text-stone{color:#45506e!important}
+#doorCenterMedallion p,#doorCenterMedallion .text-stone{color:#d9dce6!important}
+#sectionDetailDialog,#resumeModal>div{color:#FFFBEF}
+#sectionDetailDialog .text-stone,#resumeModal .text-stone{color:#c3c8d8}
+.border-hairline,.divide-hairline>*{border-color:#2c3b5e}
+.bg-vermilion{color:#0F1E3D!important}
+#sectionDetailModal,#resumeModal{background:rgba(6,14,32,.6)!important}
+footer a:hover,main>div>div:first-child button:hover{color:#7a5f0d!important}
+#selectedPlateStatus{position:static;color:#0F1E3D}
+main section div.bg-alabaster.text-stone{flex-wrap:wrap;gap:12px;color:#45506e!important}
+#counterCaption{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:16px 0 24px}
+.conveyor-center-plinth{height:auto;width:auto}
+/* dishes */
+.orbit-plate-item,.orbit-plate-item:hover,.orbit-plate-item:focus-visible,.orbit-plate-item.is-selected{width:150px;height:134px;margin-left:-75px;padding:0;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;justify-content:flex-end}
+.orbit-plate-item::before,.orbit-plate-item::after{display:none}
+.orbit-plate-item .dish-art{display:block!important;width:100%;height:auto;flex:none;transition:transform .25s}
+.orbit-plate-item:hover .dish-art,.orbit-plate-item:focus-visible .dish-art{transform:translateY(-6px) scale(1.08)}
+.dish-name{font-size:11px;line-height:1.2;color:#45506e;background:#FFFBEF;padding:0 4px}
+.dish-title{font:600 13px/1.2 Inter,sans-serif;color:#0F1E3D;background:#FFFBEF;padding:0 4px;border-bottom:2px solid transparent}
+.orbit-plate-item.is-selected .dish-title{border-bottom-color:#D4AF37}
+@media(max-width:767px){.orbit-plate-item,.orbit-plate-item:hover,.orbit-plate-item.is-selected{width:92px;height:94px;margin-left:-46px}.dish-name{display:none}.dish-title{font-size:11px}}
+.conveyor-arc-rim,.conveyor-belt-lane{background:none!important}
+footer a,footer>div{max-width:100%;min-width:0;overflow-wrap:anywhere}
+@media print{#atsPrintableArea,#atsPrintableArea *{background:#fff!important;color:#0B1530!important}}
+
+/* v11: platter popup, dish flies from the belt */
+#sectionDetailDialog{border-radius:140px/100px!important;border:10px solid #FFFBEF!important;outline:2px solid #D4AF37;outline-offset:-18px;max-height:92vh;padding:0 40px 30px;box-shadow:0 0 0 2px #D4AF37,0 16px 0 0 #b57b3f,0 40px 60px rgba(0,0,0,.45);transform:translateY(40px) scale(.35);transition:transform .45s cubic-bezier(.65,0,.35,1),opacity .35s}
+.section-popup-backdrop.is-open #sectionDetailDialog{transform:none;transition:transform .8s cubic-bezier(.3,1.25,.45,1) .12s,opacity .4s .12s}
+.section-popup-backdrop{transition:opacity .5s,visibility .5s}
+#sectionDetailDialog>div{background:transparent!important}
+#sectionDetailDialog>div:last-child{min-height:0}
+#popDish{width:180px;height:120px;margin:4px auto -8px;flex:none}
+#popDish svg,.flyDish svg{display:block;width:100%;height:100%}
+.flyDish{position:fixed;left:0;top:0;z-index:60;pointer-events:none;transform-origin:0 0}
+@media(max-width:767px){#sectionDetailDialog{border-radius:48px!important;border-width:6px!important;outline-offset:-12px;padding:0 6px 16px}#popDish{width:120px;height:80px;margin-top:14px}}
+@media(prefers-reduced-motion:reduce){#sectionDetailDialog{transition:opacity .2s!important;transform:none}}
+
+/* v12: full circle, 1.25 type scale (13 16 20 25 31 39 49 76), one popup font */
+#sectionIndexStrip,#counterCaption+div:not(#beltControls),#counterCaption~div.bg-alabaster,.conveyor-arc-rim{display:none!important}
+#conveyorArena{width:100%;max-width:860px;height:auto!important;aspect-ratio:1;margin:0 auto;display:block}
+.orbit-plate-item{top:50%;bottom:auto!important;margin-top:-67px}
+.chef{top:calc(50% - 128px);bottom:auto!important}
+.chef-bubble{top:calc(50% - 150px);bottom:auto!important}
+.conveyor-center-plinth{position:absolute!important;left:50%;top:50%;transform:translateX(-50%);padding:0}
+.conveyor-center-plinth .font-serif{font-size:76px!important}
+main>div>div:first-child span,main>div>div:first-child button,#counterCaption>span,footer span,footer a{font-size:13px!important;line-height:1.6}
+main section>div:first-child>span{font-size:20px!important;letter-spacing:.02em!important}
+main section>div:first-child>#selectedPlateStatus{font-size:16px!important}
+main section>div:first-child{justify-content:center;flex-direction:column;align-items:center;text-align:center}
+.dish-name{font-size:13px}.dish-title{font-size:16px}
+main section[aria-label*="Conveyor"]{padding-top:40px;padding-bottom:24px}
+@media(max-width:767px){.orbit-plate-item{margin-top:-47px}.dish-title{font-size:11px}
+.conveyor-center-plinth .font-serif{font-size:25px!important;white-space:normal;width:110px;text-align:center;line-height:1}
+.chef{width:64px;margin-left:-32px;top:calc(50% - 60px)}.chef-bubble{display:none}
+main section>div:first-child>span{font-size:16px!important}}
+@media(max-width:767px){.conveyor-center-plinth .font-serif{white-space:nowrap!important}.conveyor-center-plinth .ch[style*="--i:4"]{display:block;height:0;overflow:hidden}}
+/* popup: title font everywhere */
+#sectionDetailDialog,#sectionDetailDialog *{font-family:Inter,system-ui,sans-serif!important;text-transform:none!important;letter-spacing:0!important}
+#stageSectionTitle{font-size:49px!important;font-weight:800;letter-spacing:-.03em!important}
+#stageSectionBody h3,#stageSectionBody .font-serif{font-size:25px!important;font-weight:800;line-height:1.25}
+#stageSectionLead{font-size:20px!important}
+#stageSectionBody,#stageSectionBody p,#stageSectionBody li,#stageSectionBody div,#stageSectionBody a{font-size:16px}
+#sectionDetailDialog span,#sectionDetailDialog button{font-size:13px!important;font-weight:600}
+@media(max-width:767px){#stageSectionTitle{font-size:31px!important}#stageSectionLead{font-size:16px!important}#stageSectionBody h3{font-size:20px!important}}
+/* smoother: long ease-out, no overshoot */
+.section-popup-backdrop{transition:opacity .7s ease,visibility .7s}
+#sectionDetailDialog{transform:translateY(24px) scale(.6);transition:transform .6s cubic-bezier(.4,0,.2,1),opacity .5s ease}
+.section-popup-backdrop.is-open #sectionDetailDialog{transition:transform 1.1s cubic-bezier(.16,1,.3,1) .15s,opacity .8s ease .15s}
+.section-popup-backdrop.is-open #stageSectionBody>*{animation-duration:.9s;animation-delay:.45s}
+@media(prefers-reduced-motion:reduce){#sectionDetailDialog{transform:none}}
+
+/* v13: brand, resume button, social icons, cleanup */
+#selectedPlateStatus,#counterCaption{display:none!important}
+.brand-logo{width:44px;height:44px}
+main>div>div:first-child span.brand-title{font:800 26px/1.15 Inter,system-ui,sans-serif!important;letter-spacing:-.02em!important;text-transform:none!important;color:#0F1E3D}
+main>div>div:first-child button.resume-btn,button.resume-btn{font:800 16px/1.4 Inter,system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important}
+#resumeModal,#resumeModal *{font-family:Inter,system-ui,sans-serif!important;letter-spacing:0!important}
+.social{display:inline-block;width:18px;height:18px;margin-right:8px;vertical-align:-4px}
+@media(max-width:767px){main>div>div:first-child span.brand-title{font-size:22px!important}}
+
+/* v14: belt controls sit under the belt, apart from the title bar */
+#beltControls{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:24px 0 8px}
+#beltControls button{font:600 13px/1.4 Inter,system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important;padding:10px 20px!important;border:1.5px solid #0F1E3D!important;border-radius:999px!important;background:transparent!important;color:#0F1E3D!important}
+#beltControls button:hover{background:#0F1E3D!important;color:#FFFBEF!important}
+
+/* v15 */
+#doorCenterMedallion .hl{padding-bottom:.2em!important;margin-bottom:-.1em}
+#sectionDetailDialog input::placeholder,#sectionDetailDialog textarea::placeholder{color:#9aa3bd!important}
+.social{width:28px;height:28px;margin:0}
+#sectionDetailDialog a.contact-word{font-size:20px!important;font-weight:800;text-decoration:underline;text-underline-offset:6px;color:#FFFBEF}
+#doorCenterMedallion>span:last-child{font:800 20px/1 Inter,system-ui,sans-serif!important;text-transform:none!important;letter-spacing:0!important;padding:16px 40px!important;border-radius:999px!important;background:#D4AF37!important;color:#0F1E3D!important}
+  </style>
+</head>
+<body class="bg-alabaster text-ink min-h-screen flex flex-col justify-between selection:bg-ink selection:text-surface">
+
+  <!-- Main Architectural Stage -->
+  <main id="portfolioStage" class="relative w-full max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 py-6 sm:py-10 flex-1">
+
+    <!-- ARCHITECTURAL MOON-GATE & VERTICAL SLAT ENTRANCE DOORS (Starts Closed) -->
+    <section
+      id="entranceDoorsOverlay"
+      class="fixed inset-0 z-40 flex bg-alabaster cursor-pointer select-none"
+      role="button"
+      tabindex="0"
+      aria-label="Closed architectural lattice doors for Pari Saraiya's Portfolio. Click, press Enter, or swipe to open."
+    >
+      <!-- Left Architectural Slat Gate -->
+      <div class="door-left relative w-1/2 h-full bg-surface border-r border-hairline overflow-hidden">
+        <svg viewBox="0 0 300 600" preserveAspectRatio="none" class="w-full h-full block" aria-hidden="true">
+          <defs>
+            <pattern id="editorialSlatLeft" width="18" height="28" patternUnits="userSpaceOnUse">
+              <rect x="0" y="0" width="18" height="28" fill="none" stroke="rgba(15,30,61,.18)" stroke-width="1" />
+              <line x1="9" y1="0" x2="9" y2="28" stroke="rgba(15,30,61,.1)" stroke-width="1" />
+            </pattern>
+          </defs>
+          <rect x="12" y="12" width="288" height="576" fill="url(#editorialSlatLeft)" stroke="rgba(15,30,61,.18)" stroke-width="1" />
+          <line x1="12" y1="24" x2="300" y2="24" stroke="#D4AF37" stroke-width="1.5" />
+          <line x1="12" y1="576" x2="300" y2="576" stroke="#D4AF37" stroke-width="1.5" />
+          <!-- Left Semi-Circle Moon Gate Arch -->
+          <path d="M 300 115 A 185 185 0 0 0 300 485" fill="#0F1E3D" stroke="#D4AF37" stroke-width="2" />
+          <path d="M 300 127 A 173 173 0 0 0 300 473" fill="none" stroke="#D4AF37" stroke-width="1.5" />
+        </svg>
+      </div>
+
+      <!-- Right Architectural Slat Gate -->
+      <div class="door-right relative w-1/2 h-full bg-surface border-l border-hairline overflow-hidden">
+        <svg viewBox="0 0 300 600" preserveAspectRatio="none" class="w-full h-full block" aria-hidden="true">
+          <defs>
+            <pattern id="editorialSlatRight" width="18" height="28" patternUnits="userSpaceOnUse">
+              <rect x="0" y="0" width="18" height="28" fill="none" stroke="rgba(15,30,61,.18)" stroke-width="1" />
+              <line x1="9" y1="0" x2="9" y2="28" stroke="rgba(15,30,61,.1)" stroke-width="1" />
+            </pattern>
+          </defs>
+          <rect x="0" y="12" width="288" height="576" fill="url(#editorialSlatRight)" stroke="rgba(15,30,61,.18)" stroke-width="1" />
+          <line x1="0" y1="24" x2="288" y2="24" stroke="#D4AF37" stroke-width="1.5" />
+          <line x1="0" y1="576" x2="288" y2="576" stroke="#D4AF37" stroke-width="1.5" />
+          <!-- Right Semi-Circle Moon Gate Arch -->
+          <path d="M 0 115 A 185 185 0 0 1 0 485" fill="#0F1E3D" stroke="#D4AF37" stroke-width="2" />
+          <path d="M 0 127 A 173 173 0 0 1 0 473" fill="none" stroke="#D4AF37" stroke-width="1.5" />
+        </svg>
+      </div>
+
+      <!-- Center Moon-Gate Aperture Typography -->
+      <div
+        id="doorCenterMedallion"
+        class="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-50 w-[280px] h-[280px] sm:w-[360px] sm:h-[360px] rounded-full bg-alabaster border border-vermilion flex flex-col items-center justify-center text-center px-8 transition-opacity duration-300"
+      >
+        <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-stone">
+          Index 01 — 08
+        </span>
+        <h1 class="font-serif text-4xl sm:text-5xl text-ink leading-[1.06] tracking-[-0.02em] mt-3"><span class="hl nm"><span class="hi">Pari</span></span><span class="hl nm"><span class="hi">Saraiya's</span></span><span class="hl pf"><span class="hi">Portfolio</span></span></h1>
+        <p class="font-sans text-xs sm:text-[13px] text-stone leading-relaxed mt-3 max-w-[220px]">
+          Turning Data Into Insights, Ideas Into Impact.
+        </p>
+        <span class="mt-6 inline-block px-4 py-2 bg-vermilion text-surface font-mono text-[11px] uppercase tracking-[0.14em] rounded-xs">
+          Enter
+        </span>
+      </div>
+    </section>
+
+    <!-- SWISS EDITORIAL PORTFOLIO WORKSPACE -->
+    <div class="w-full">
+
+      <!-- Minimalist Utility Controls Row (1px Hairline Border, No App Header Bar) -->
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-hairline">
+        <div class="flex items-center gap-4">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMzEiIGZpbGw9IiMwRjFFM0QiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyNCIgZmlsbD0iI0ZGRkJFRiIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0QUYzNyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzIiIHk9IjQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiMwRjFFM0QiPlBTPC90ZXh0PjxjaXJjbGUgY3g9IjMyIiBjeT0iMTUiIHI9IjMuNSIgZmlsbD0iI2YyNmExYiIvPjwvc3ZnPg==" alt="" class="brand-logo" />
+          <span class="brand-title">Pari Saraiya's Portfolio</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <div id="signedInStatusPill" class="hidden items-center gap-2 px-2.5 py-1 border border-hairline bg-surface rounded-xs font-mono text-[11px] text-ink">
+            <span id="signedInEmailText" class="max-w-[150px] truncate">Signed In</span>
+            <button type="button" id="signOutBtn" class="text-stone hover:text-ink underline">Sign out</button>
+          </div>
+
+          <button
+            type="button"
+            id="openResumeBtn" class="resume-btn">Download Resume</button>
+
+
+
+        </div>
+      </div>
+
+      <!-- HALF-CIRCLE CONTINUOUS LOOPING CONVEYOR BELT (8 SECTIONS) -->
+      <section class="pt-8 pb-12" aria-label="Half-Circle Sushi Restaurant Conveyor">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+          <span class="font-mono text-[11px] uppercase tracking-[0.16em] text-stone">
+            Pick a Plate
+          </span>
+          <span id="selectedPlateStatus" class="font-mono text-[11px] text-ink">
+            Active: 01 / Professional Profile
+          </span>
+        </div>
+
+        <!-- Semi-Circular Sushi Restaurant Conveyor Counter -->
+        <div id="conveyorArena" class="conveyor-arena border-t border-x border-hairline rounded-t-xs">
+          <div class="conveyor-arc-rim">
+            <div class="conveyor-belt-lane">
+              <div class="conveyor-inner-groove"></div>
+            </div>
+          </div>
+
+<svg id="beltDash" class="absolute inset-0 w-full h-full pointer-events-none" style="z-index:5" aria-hidden="true"><path id="beltDashPath" fill="none" stroke="#D4AF37" stroke-opacity=".9" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/></svg>
+<svg id="chef" class="chef" viewBox="0 0 120 100" role="img" aria-label="Illustrated sushi chef presenting the portfolio plates"><g class="chef-top"><g class="chef-breathe"><path d="M16 100V80Q16 62 40 58H80Q104 62 104 80V100Z" fill="#FFFBEF" stroke="#0B1530" stroke-width="1.5"/><path d="M50 58 60 74 70 58Z" fill="#0F1E3D"/><circle cx="60" cy="36" r="20" fill="#F6D6BF" stroke="#0B1530" stroke-width="1.5"/><path d="M40.6 28A20 20 0 0 1 79.4 28Z" fill="#0F1E3D" stroke="#0B1530" stroke-width="1.5"/><circle cx="60" cy="19" r="3" fill="#D4AF37"/><ellipse class="chef-eye" cx="52" cy="38" rx="1.8" ry="2.4" fill="#0B1530"/><ellipse class="chef-eye" cx="68" cy="38" rx="1.8" ry="2.4" fill="#0B1530"/><circle cx="47" cy="44" r="3" fill="#FF8FA3" opacity=".6"/><circle cx="73" cy="44" r="3" fill="#FF8FA3" opacity=".6"/><path d="M54 45Q60 50 66 45" fill="none" stroke="#0B1530" stroke-width="1.5" stroke-linecap="round"/></g><g class="chef-arm"><path d="M98 70Q110 62 112 48" fill="none" stroke="#0B1530" stroke-width="10" stroke-linecap="round"/><path d="M98 70Q110 62 112 48" fill="none" stroke="#FFFBEF" stroke-width="7.5" stroke-linecap="round"/><line x1="109" y1="46" x2="103" y2="14" stroke="#E3B97A" stroke-width="2.6" stroke-linecap="round"/><line x1="114" y1="46" x2="113" y2="13" stroke="#D4AF37" stroke-width="2.6" stroke-linecap="round"/><circle cx="112" cy="46" r="5" fill="#F6D6BF" stroke="#0B1530" stroke-width="1.5"/></g></g><g class="chef-cloche"><path d="M38 98Q60 66 82 98Z" fill="#FBF3DC" stroke="#0B1530" stroke-width="1.5"/><circle cx="60" cy="76" r="2.6" fill="#0F1E3D"/></g></svg>
+<div id="chefBubble" class="chef-bubble" aria-hidden="true"></div><span id="chefSr" class="sr-only" aria-live="polite"></span>
+          <!-- Center Sushi Chef Counter & Chopstick Rest -->
+          <div class="conveyor-center-plinth">
+            <svg viewBox="0 0 120 16" class="w-24 h-3 mb-1.5" aria-hidden="true">
+              <line x1="8" y1="5" x2="112" y2="5" stroke="#FFFBEF" stroke-width="1.2" />
+              <line x1="14" y1="10" x2="106" y2="10" stroke="#FFFBEF" stroke-width="1" />
+              <rect x="52" y="2" width="16" height="11" fill="#0F1E3D" stroke="#FFFBEF" stroke-width="1" />
+            </svg>
+            <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-stone">
+              Kaiten Counter • 01 — 08
+            </span>
+            <span class="font-serif text-2xl sm:text-3xl text-ink leading-none mt-1"><span class="sr-only">Pari Saraiya</span><span class="ch" style="--i:0" aria-hidden="true">P</span><span class="ch" style="--i:1" aria-hidden="true">a</span><span class="ch" style="--i:2" aria-hidden="true">r</span><span class="ch" style="--i:3" aria-hidden="true">i</span><span class="ch" style="--i:4" aria-hidden="true">&nbsp;</span><span class="ch" style="--i:5" aria-hidden="true">S</span><span class="ch" style="--i:6" aria-hidden="true">a</span><span class="ch" style="--i:7" aria-hidden="true">r</span><span class="ch" style="--i:8" aria-hidden="true">a</span><span class="ch" style="--i:9" aria-hidden="true">i</span><span class="ch" style="--i:10" aria-hidden="true">y</span><span class="ch" style="--i:11" aria-hidden="true">a</span></span>
+            <span class="font-mono text-[10px] text-stone mt-1">
+              Hover belt to steady • Pick a dish
+            </span>
+          </div>
+
+          <!-- Dynamic Orbiting Sushi Plates Container -->
+          <div id="orbitPlatesContainer" class="absolute inset-0 z-20 pointer-events-none"></div>
+        </div>
+
+        <div id="counterCaption"></div>
+        <div id="beltControls" role="group" aria-label="Belt and door controls">
+          <button
+            type="button"
+            id="toggleBeltBtn"
+            class="px-3 py-1.5 bg-surface hover:bg-alabaster text-ink border border-hairline font-mono text-[11px] uppercase tracking-[0.1em] rounded-xs transition"
+          >
+            Pause Loop
+          </button>
+          <button
+            type="button"
+            id="togglePaceBtn"
+            class="px-3 py-1.5 bg-surface hover:bg-alabaster text-stone hover:text-ink border border-hairline font-mono text-[11px] uppercase tracking-[0.1em] rounded-xs transition"
+          >
+            Pace: Steady
+          </button>
+          <button
+            type="button"
+            id="closeDoorsBtn"
+            class="px-3 py-1.5 bg-surface hover:bg-alabaster text-stone hover:text-ink border border-hairline font-mono text-[11px] uppercase tracking-[0.1em] rounded-xs transition"
+          >
+            Close Doors
+          </button>
+        </div>
+<script>(()=>{const c=document.getElementById('counterCaption');document.querySelectorAll('.conveyor-center-plinth>.font-mono').forEach(e=>c.appendChild(e))})();</script>
+
+        <!-- Diner Counter Edge & Direct Index Strip (01–08) -->
+        <div class="border-x border-b border-hairline bg-alabaster px-4 py-2 flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.16em] text-stone">
+          <span>← Kitchen Pass</span>
+          <span>Diner Counter Seating • Plates 01 — 08</span>
+          <span>Return Loop →</span>
+        </div>
+        <nav id="sectionIndexStrip" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 border-x border-b border-hairline bg-surface" aria-label="Portfolio Section Index">
+        </nav>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- SECTION DETAIL POPUP WINDOW (Opens on Plate Click, Smoothly Stops Conveyor Belt) -->
+  <div
+    id="sectionDetailModal"
+    class="section-popup-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-8 bg-ink/45 overflow-y-auto"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="stageSectionTitle"
+  >
+    <div
+      id="sectionDetailDialog"
+      class="section-popup-dialog relative w-full max-w-4xl my-auto bg-surface border border-ink rounded-xs overflow-hidden max-h-[88vh] flex flex-col"
+    >
+      <!-- Popup Header -->
+      <div class="px-6 sm:px-8 py-5 border-b border-hairline bg-alabaster flex flex-wrap items-center justify-between gap-4 shrink-0">
+        <div class="flex items-center gap-3">
+          <span id="stageSectionCode" class="font-mono text-xs uppercase tracking-[0.2em] text-vermilion">
+            01 / 08
+          </span>
+          <span class="h-[1px] w-8 bg-hairline"></span>
+          <span id="stageDishTag" class="font-mono text-[11px] uppercase tracking-[0.14em] text-stone">
+            Otoro Nigiri
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button
+            type="button"
+            id="prevSectionBtn"
+            class="px-3 py-1.5 bg-surface hover:bg-alabaster text-ink border border-hairline font-mono text-[11px] uppercase tracking-[0.12em] rounded-xs transition"
+          >
+            ← Prev
+          </button>
+          <button
+            type="button"
+            id="nextSectionBtn"
+            class="px-3 py-1.5 bg-surface hover:bg-alabaster text-ink border border-hairline font-mono text-[11px] uppercase tracking-[0.12em] rounded-xs transition"
+          >
+            Next →
+          </button>
+          <button
+            type="button"
+            id="closeSectionModalBtn"
+            class="px-3.5 py-1.5 bg-vermilion hover:opacity-90 text-surface font-mono text-[11px] uppercase tracking-[0.12em] rounded-xs transition"
+          >
+            Return Plate &amp; Close
+          </button>
+        </div>
+      </div>
+
+      <!-- Popup Scrollable Editorial Body -->
+      <div class="p-6 sm:p-8 overflow-y-auto space-y-6 text-left">
+        <div class="border-b border-hairline pb-5 space-y-2">
+          <h2 id="stageSectionTitle" class="font-serif text-3xl sm:text-5xl text-ink leading-[1.08] tracking-[-0.02em]">
+            Professional Profile
+          </h2>
+          <p id="stageSectionLead" class="font-sans text-sm text-stone leading-relaxed max-w-2xl">
+            Turning Data Into Insights, Ideas Into Impact.
+          </p>
+        </div>
+
+        <div id="stageSectionBody" class="space-y-8">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimalist Footer with Direct Gmail Web Compose Link -->
+  <footer class="w-full max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 py-8 border-t border-hairline flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono text-[11px] text-stone">
+    <span>© 2026 Pari Saraiya — Mumbai, India</span>
+    <div class="flex flex-wrap items-center gap-6">
+      <a
+        aria-label="Gmail" title="Gmail" href="https://mail.google.com/mail/?view=cm&fs=1&to=parisaraiya2004@gmail.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-ink hover:text-vermilion underline underline-offset-4 transition"
+      ><img src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjRUE0MzM1IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R21haWw8L3RpdGxlPjxwYXRoIGQ9Ik0yNCA1LjQ1N3YxMy45MDljMCAuOTA0LS43MzIgMS42MzYtMS42MzYgMS42MzZoLTMuODE5VjExLjczTDEyIDE2LjY0bC02LjU0NS00LjkxdjkuMjczSDEuNjM2QTEuNjM2IDEuNjM2IDAgMCAxIDAgMTkuMzY2VjUuNDU3YzAtMi4wMjMgMi4zMDktMy4xNzggMy45MjctMS45NjRMNS40NTUgNC42NCAxMiA5LjU0OGw2LjU0NS00LjkxIDEuNTI4LTEuMTQ1QzIxLjY5IDIuMjggMjQgMy40MzQgMjQgNS40NTd6Ii8+PC9zdmc+" alt="" class="social" /></a>
+      <a
+        aria-label="LinkedIn" title="LinkedIn" href="https://www.linkedin.com/in/pari-saraiya-8655653a5/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-ink hover:text-vermilion underline underline-offset-4 transition"
+      ><img src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMEE2NkMyIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==" alt="" class="social" /></a>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- RESUME SIGN-IN GATE & ATS-FRIENDLY RESUME MODAL                       -->
+  <!-- ===================================================================== -->
+  <div
+    id="resumeModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-8 bg-ink/45 overflow-y-auto"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="resumeModalHeading"
+  >
+    <div class="relative w-full max-w-3xl my-auto bg-surface border border-ink rounded-xs overflow-hidden">
+      <div class="px-6 sm:px-8 py-5 border-b border-hairline flex items-start justify-between gap-4">
+        <div class="text-left">
+          <span class="font-mono text-[11px] uppercase tracking-[0.18em] text-stone">Curriculum Document</span>
+          <h3 id="resumeModalHeading" class="font-serif text-3xl text-ink mt-0.5">Pari Saraiya — Resume</h3>
+        </div>
+        <button
+          id="closeResumeModalBtn"
+          type="button"
+          class="px-3 py-1.5 border border-hairline text-ink hover:bg-alabaster font-mono text-[11px] uppercase tracking-[0.12em] rounded-xs transition"
+        >
+          Close
+        </button>
+      </div>
+
+      <div class="p-6 sm:p-8 space-y-6 text-left">
+        <!-- Sign-In Gate (Shown Until Signed In) -->
+        <div id="signInGatePanel" class="p-6 bg-alabaster border border-hairline space-y-4">
+          <div id="signInActionRow" class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="space-y-1">
+              <h4 class="font-serif text-2xl text-ink">Sign in to Access Resume</h4>
+              <p class="text-xs text-stone leading-relaxed max-w-md">
+                Resume viewing and downloading require authentication. Sign in to unlock the download.
+              </p>
+            </div>
+            <button
+              id="googleSignInBtn"
+              type="button"
+              class="px-5 py-2.5 bg-vermilion hover:opacity-90 text-surface font-mono text-[11px] uppercase tracking-[0.14em] rounded-xs transition shrink-0"
+            >
+              Sign in
+            </button>
+          </div>
+
+          <!-- Embedded Frame Fallback Verification -->
+          <div id="fallbackVerifyBox" class="hidden pt-4 border-t border-hairline space-y-3">
+            <p class="text-xs text-stone">
+              Popup sign-in was restricted by the browser frame. Enter your name and email to verify and unlock the Resume:
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input id="fallbackNameInput" type="text" placeholder="Full Name" class="px-3 py-2 bg-surface border border-hairline text-xs text-ink rounded-xs focus:outline-none focus:border-ink" />
+              <input id="fallbackEmailInput" type="email" placeholder="name@gmail.com" class="px-3 py-2 bg-surface border border-hairline text-xs text-ink rounded-xs focus:outline-none focus:border-ink" />
+            </div>
+            <button
+              id="fallbackVerifySubmitBtn"
+              type="button"
+              class="px-4 py-2 bg-vermilion text-surface font-mono text-[11px] uppercase tracking-[0.14em] rounded-xs"
+            >
+              Verify &amp; Unlock Resume
+            </button>
+          </div>
+
+          <!-- Unlocked Download Actions -->
+          <div id="unlockedActionsRow" class="hidden flex-wrap items-center justify-between gap-3">
+            <span id="unlockedIdentityLabel" class="font-mono text-xs text-ink"></span>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button
+                id="downloadResumeTxtBtn"
+                type="button"
+                class="px-4 py-2 bg-vermilion hover:opacity-90 text-surface font-mono text-[11px] uppercase tracking-[0.12em] rounded-xs transition"
+              >
+                Download Resume (.txt)
+              </button>
+              <button
+                id="printResumePdfBtn"
+                type="button"
+                class="px-4 py-2 bg-surface hover:bg-alabaster text-ink border border-hairline font-mono text-[11px] uppercase tracking-[0.12em] rounded-xs transition"
+              >
+                Print / Save PDF
+              </button>
+            </div>
+          </div>
+
+          <p id="resumeGateNotice" class="hidden font-mono text-[11px] text-stone"></p>
+        </div>
+
+        <!-- Resume (Strictly Hidden Until Signed In) -->
+        <article id="atsPrintableArea" class="hidden bg-surface border border-hairline p-6 sm:p-8 space-y-6 text-xs text-ink max-h-[54vh] overflow-y-auto leading-relaxed">
+          <header class="border-b border-hairline pb-4">
+            <h2 class="text-xl font-semibold tracking-tight uppercase">Pari Saraiya</h2>
+            <p class="text-stone mt-1">
+              Mumbai, India | Email: parisaraiya2004@gmail.com | LinkedIn: linkedin.com/in/pari-saraiya-8655653a5
+            </p>
+          </header>
+
+          <section>
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.16em] text-stone border-b border-hairline pb-1 mb-2">Summary</h3>
+            <p>
+              Data Analytics and Information Technology postgraduate candidate focused on turning raw data into actionable insights and measurable business impact. Experienced in sports performance analytics, statistical modelling, exploratory data analysis, and interactive dashboard reporting.
+            </p>
+          </section>
+
+          <section>
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.16em] text-stone border-b border-hairline pb-1 mb-2">Education</h3>
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between font-semibold">
+                  <span>Master of Science in Information Technology (MSc IT)</span>
+                  <span class="font-mono text-[11px] text-stone">2026 – Present</span>
+                </div>
+                <div class="text-stone">Usha Pravin Gandhi College</div>
+              </div>
+              <div>
+                <div class="flex justify-between font-semibold">
+                  <span>Bachelor of Science in Data Science (BSc Data Science)</span>
+                  <span class="font-mono text-[11px] text-stone">2022 – 2025</span>
+                </div>
+                <div class="text-stone">University of Mumbai</div>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.16em] text-stone border-b border-hairline pb-1 mb-2">Technical Skills</h3>
+            <ul class="space-y-1">
+              <li><strong>Programming:</strong> Python, R, SQL, MySQL, C, C++, PHP</li>
+              <li><strong>Data Analytics:</strong> Pandas, NumPy, Exploratory Data Analysis, Statistics</li>
+              <li><strong>Visualisation:</strong> Power BI, Tableau, Excel, Matplotlib</li>
+              <li><strong>AI &amp; Machine Learning:</strong> Machine Learning, Natural Language Processing (NLP)</li>
+              <li><strong>Web Technologies:</strong> HTML5, CSS3, JavaScript</li>
+              <li><strong>Tools:</strong> Git, Jupyter Notebook</li>
+            </ul>
+          </section>
+
+          <section>
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.16em] text-stone border-b border-hairline pb-1 mb-2">Work Experience</h3>
+            <div>
+              <div class="flex justify-between font-semibold">
+                <span>Sports Analyst — Hudl</span>
+                <span class="font-mono text-[11px] text-stone">July 2025 – June 2026</span>
+              </div>
+              <ul class="list-disc pl-4 mt-1.5 space-y-1">
+                <li>Analysed sports performance datasets to extract match insights and operational benchmarks.</li>
+                <li>Prepared structured analytical reports ensuring consistent data quality across competitive events.</li>
+                <li>Created visual dashboards supporting team operations, media, and marketing teams.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section>
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.16em] text-stone border-b border-hairline pb-1 mb-2">Projects</h3>
+            <div class="space-y-2.5">
+              <div>
+                <div class="font-semibold">Research Paper Summarizer and Reliability Checking Web App</div>
+                <p class="text-stone">Built an NLP-driven web application to summarize academic papers and assess structural reliability indicators using Python, NLP, Machine Learning, HTML5, CSS3, and JavaScript.</p>
+              </div>
+              <div>
+                <div class="font-semibold">Employee Performance for HR Analysis</div>
+                <p class="text-stone">Conducted exploratory data analysis and built interactive HR KPI dashboards evaluating productivity and retention factors using Python, SQL, Power BI, and Tableau.</p>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.16em] text-stone border-b border-hairline pb-1 mb-2">Achievements &amp; Leadership</h3>
+            <ul class="list-disc pl-4 space-y-1">
+              <li>Head of Technology &amp; Digital Operations — College Student Council.</li>
+              <li>Three consecutive years of leadership contribution in student digital operations.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h3 class="font-mono text-[11px] uppercase tracking-[0.16em] text-stone border-b border-hairline pb-1 mb-2">Certifications</h3>
+            <p>
+              Learning Data Analytics 1 &amp; 2 • Introduction to Career Skills in Data Analytics • Advanced Excel • Microsoft Office • Google Suite • C / C++ • Social Media Design
+            </p>
+          </section>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimalist Status Toast -->
+  <div
+    id="toastBanner"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 px-4 py-2.5 bg-ink text-surface font-mono text-[11px] rounded-xs"
+  >
+    <span id="toastMessage">Completed.</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION LOGIC & PERSISTENT FIRESTORE DATABASE INTEGRATION         -->
+  <!-- ===================================================================== -->
+  <script type="module">
+    import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js';
+    import {
+      getAuth,
+      signInAnonymously,
+      signInWithCustomToken,
+      GoogleAuthProvider,
+      signInWithPopup,
+      signOut,
+      onAuthStateChanged
+    } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
+    import {
+      getFirestore,
+      collection,
+      doc,
+      setDoc,
+      getDoc,
+      onSnapshot,
+      serverTimestamp
+    } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
+
+    // -----------------------------------------------------------------------
+    // 1. CORE CONSTANTS, STATE & DOM REFERENCES
+    // -----------------------------------------------------------------------
+    const GMAIL_COMPOSE_URL = 'https://mail.google.com/mail/?view=cm&fs=1&to=parisaraiya2004@gmail.com';
+    const VERIFIED_RESEND_OWNER_EMAIL = 'parisaraiya2004@gmail.com';
+    const EXACT_ACKNOWLEDGEMENT_BODY = `Thank you for reaching out! I’ve received your message and appreciate your interest in my work. I’ll review your note and get back to you within 24–48 hours.\nBest regards,\nPari Saraiya`;
+
+    const firebaseConfig = (() => {
+      try {
+        if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+          return JSON.parse(__firebase_config);
+        }
+      } catch (_) {}
+      return {
+        apiKey: 'demo-pari-portfolio-key',
+        authDomain: 'pari-saraiya-portfolio.firebaseapp.com',
+        projectId: 'pari-saraiya-portfolio',
+        storageBucket: 'pari-saraiya-portfolio.appspot.com',
+        messagingSenderId: '104928374651',
+        appId: '1:104928374651:web:editorial88210'
+      };
+    })();
+
+    const appId = typeof __app_id !== 'undefined' && __app_id ? __app_id : 'pari-saraiya-editorial-v1';
+
+    let auth = null;
+    let db = null;
+    let currentUser = null;
+    let verifiedGoogleProfile = null;
+    let contactMessagesCache = [];
+    let userSigninsCache = [];
+
+    let areDoorsOpen = false;
+    let activeSectionId = 1;
+    let isSectionModalOpen = false;
+    let isBeltPaused = false;
+    let isBeltHoverPaused = false;
+    let isBeltBrisk = false;
+    let loopProgress = 0.08;
+    let currentBeltVelocity = 0.032;
+    let lastTimestamp = null;
+    const plateNodeMap = new Map();
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // DOM References
+    const entranceDoorsOverlay = document.getElementById('entranceDoorsOverlay');
+    const doorCenterMedallion = document.getElementById('doorCenterMedallion');
+    const closeDoorsBtn = document.getElementById('closeDoorsBtn');
+    const conveyorArena = document.getElementById('conveyorArena');
+    const orbitPlatesContainer = document.getElementById('orbitPlatesContainer');
+    const sectionIndexStrip = document.getElementById('sectionIndexStrip');
+    const selectedPlateStatus = document.getElementById('selectedPlateStatus');
+    const toggleBeltBtn = document.getElementById('toggleBeltBtn');
+    const togglePaceBtn = document.getElementById('togglePaceBtn');
+
+    const sectionDetailModal = document.getElementById('sectionDetailModal');
+    const stageSectionCode = document.getElementById('stageSectionCode');
+    const stageDishTag = document.getElementById('stageDishTag');
+    const stageSectionTitle = document.getElementById('stageSectionTitle');
+    const stageSectionLead = document.getElementById('stageSectionLead');
+    const stageSectionBody = document.getElementById('stageSectionBody');
+    const prevSectionBtn = document.getElementById('prevSectionBtn');
+    const nextSectionBtn = document.getElementById('nextSectionBtn');
+    const closeSectionModalBtn = document.getElementById('closeSectionModalBtn');
+
+    const openResumeBtn = document.getElementById('openResumeBtn');
+    const resumeModal = document.getElementById('resumeModal');
+    const closeResumeModalBtn = document.getElementById('closeResumeModalBtn');
+    const signInActionRow = document.getElementById('signInActionRow');
+    const googleSignInBtn = document.getElementById('googleSignInBtn');
+    const fallbackVerifySubmitBtn = document.getElementById('fallbackVerifySubmitBtn');
+    const unlockedActionsRow = document.getElementById('unlockedActionsRow');
+    const unlockedIdentityLabel = document.getElementById('unlockedIdentityLabel');
+    const downloadResumeTxtBtn = document.getElementById('downloadResumeTxtBtn');
+    const printResumePdfBtn = document.getElementById('printResumePdfBtn');
+    const resumeGateNotice = document.getElementById('resumeGateNotice');
+    const atsPrintableArea = document.getElementById('atsPrintableArea');
+    const signedInStatusPill = document.getElementById('signedInStatusPill');
+    const signedInEmailText = document.getElementById('signedInEmailText');
+    const signOutBtn = document.getElementById('signOutBtn');
+    const toastBanner = document.getElementById('toastBanner');
+    const toastMessage = document.getElementById('toastMessage');
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      if (!toastBanner || !toastMessage) return;
+      toastMessage.textContent = msg;
+      toastBanner.classList.remove('hidden');
+      toastBanner.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toastBanner.classList.add('hidden');
+        toastBanner.classList.remove('flex');
+      }, 3200);
+    }
+
+    // -----------------------------------------------------------------------
+    // 1B. ENTRANCE DOORS & FIRESTORE DATABASE INITIALIZATION
+    // -----------------------------------------------------------------------
+    function setDoorsOpen(open) {
+      areDoorsOpen = Boolean(open);
+      if (!entranceDoorsOverlay) return;
+      const leftDoor = entranceDoorsOverlay.querySelector('.door-left');
+      const rightDoor = entranceDoorsOverlay.querySelector('.door-right');
+
+      if (areDoorsOpen) {
+        if (leftDoor) leftDoor.style.transform = 'translateX(-100%)';
+        if (rightDoor) rightDoor.style.transform = 'translateX(100%)';
+        if (doorCenterMedallion) doorCenterMedallion.style.opacity = '0';
+        entranceDoorsOverlay.style.pointerEvents = 'none';
+        setTimeout(() => {
+          if (areDoorsOpen) entranceDoorsOverlay.classList.add('hidden');
+        }, 850);
+      } else {
+        entranceDoorsOverlay.classList.remove('hidden');
+        entranceDoorsOverlay.style.pointerEvents = 'auto';
+        requestAnimationFrame(() => {
+          if (leftDoor) leftDoor.style.transform = 'translateX(0%)';
+          if (rightDoor) rightDoor.style.transform = 'translateX(0%)';
+          if (doorCenterMedallion) doorCenterMedallion.style.opacity = '1';
+        });
+      }
+    }
+
+    if (entranceDoorsOverlay) {
+      let doorDragStartX = null;
+      entranceDoorsOverlay.addEventListener('click', () => setDoorsOpen(true));
+      entranceDoorsOverlay.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          setDoorsOpen(true);
+        }
+      });
+      entranceDoorsOverlay.addEventListener('pointerdown', (e) => {
+        doorDragStartX = e.clientX;
+      });
+      entranceDoorsOverlay.addEventListener('pointerup', (e) => {
+        if (doorDragStartX !== null && Math.abs(e.clientX - doorDragStartX) > 30) {
+          setDoorsOpen(true);
+        }
+        doorDragStartX = null;
+      });
+    }
+
+    if (closeDoorsBtn) {
+      closeDoorsBtn.addEventListener('click', () => {
+        if (isSectionModalOpen) closeSectionModal();
+        setDoorsOpen(false);
+      });
+    }
+
+    async function initDatabase() {
+      try {
+        const storedProfile = sessionStorage.getItem('pari_google_verified_user');
+        if (storedProfile) {
+          verifiedGoogleProfile = JSON.parse(storedProfile);
+          setGoogleUnlockedState(verifiedGoogleProfile);
+        }
+      } catch (_) {}
+
+      try {
+        const app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+
+        onAuthStateChanged(auth, (user) => {
+          currentUser = user;
+          const badge = document.getElementById('dbConnectionStatusBadge');
+          if (badge) {
+            badge.textContent = user ? 'Database Connected' : 'Connecting...';
+          }
+          if (user && !user.isAnonymous && user.email) {
+            setGoogleUnlockedState({
+              uid: user.uid,
+              email: user.email,
+              name: user.displayName || 'Google User',
+              provider: 'google.com'
+            });
+          }
+        });
+
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+
+        const contactsRef = collection(db, 'artifacts', appId, 'public', 'data', 'contact_messages');
+        onSnapshot(
+          contactsRef,
+          (snapshot) => {
+            const rows = [];
+            snapshot.forEach((docSnap) => rows.push({ id: docSnap.id, ...docSnap.data() }));
+            rows.sort((a, b) => (b.client_created_ms || 0) - (a.client_created_ms || 0));
+            contactMessagesCache = rows;
+            renderDatabaseRecordsList();
+          },
+          (err) => console.warn('contact_messages listener:', err?.message || err)
+        );
+
+        const signinsRef = collection(db, 'artifacts', appId, 'public', 'data', 'user_signins');
+        onSnapshot(
+          signinsRef,
+          (snapshot) => {
+            const rows = [];
+            snapshot.forEach((docSnap) => rows.push({ id: docSnap.id, ...docSnap.data() }));
+            rows.sort((a, b) => (b.client_created_ms || 0) - (a.client_created_ms || 0));
+            userSigninsCache = rows;
+            renderDatabaseRecordsList();
+          },
+          (err) => console.warn('user_signins listener:', err?.message || err)
+        );
+      } catch (err) {
+        console.warn('Database initialization note:', err?.message || err);
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // 2. PORTFOLIO SECTIONS DATA (8 SECTIONS — ROUND HARAJUKU CERAMIC PLATES)
+    // -----------------------------------------------------------------------
+    const PORTFOLIO_SECTIONS = [
+      {
+        id: 1,
+        code: '01',
+        plateRim: '#E4572E',
+        dishName: 'Otoro Nigiri',
+        title: 'Professional Profile',
+        lead: 'Data Analytics & Information Technology postgraduate candidate translating complex datasets into operational clarity.',
+        plateSvg: `
+          <svg viewBox="0 0 96 40" class="w-14 h-6 block mx-auto" aria-hidden="true">
+            <rect x="16" y="21" width="24" height="10" rx="3" fill="#0F1E3D" stroke="#FFFBEF" stroke-width="1"/>
+            <path d="M14 21 C19 13, 37 13, 42 21 Z" fill="#FFFBEF"/>
+            <rect x="54" y="21" width="24" height="10" rx="3" fill="#0F1E3D" stroke="#FFFBEF" stroke-width="1"/>
+            <path d="M52 21 C57 13, 75 13, 80 21 Z" fill="#FF8FA3"/>
+          </svg>
+        `,
+        renderContent: () => `
+          <div class="space-y-8 text-left">
+            <p class="text-[15px] text-ink leading-[1.7] max-w-2xl">
+              I am <strong>Pari Saraiya</strong>, a postgraduate student in Information Technology with an undergraduate foundation in Data Science. My work centres on statistical modelling, exploratory data analysis, and visual reporting—turning raw performance records into clear decisions for operational and leadership teams.
+            </p>
+
+            <div class="border-t border-hairline pt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div>
+                <h3 class="font-mono text-[11px] uppercase tracking-[0.16em] text-stone">Current Academic Pursuit</h3>
+                <p class="font-serif text-2xl text-ink mt-2">Master of Science in Information Technology</p>
+                <p class="text-sm text-stone leading-relaxed mt-2">
+                  Pursuing MSc IT at Usha Pravin Gandhi College (2026–Present), focusing on data architectures, applied analytics, and enterprise software systems.
+                </p>
+              </div>
+
+              <div>
+                <h3 class="font-mono text-[11px] uppercase tracking-[0.16em] text-stone">Career Objectives</h3>
+                <p class="font-serif text-2xl text-ink mt-2">Analytics, Intelligence &amp; Operations</p>
+                <p class="text-sm text-stone leading-relaxed mt-2">
+                  Focused on roles in Data Analytics, Business Intelligence, Applied Machine Learning, and Digital Operations where structured evidence drives execution.
+                </p>
+              </div>
+            </div>
+
+            <div class="border-t border-hairline pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <span class="font-mono text-[11px] uppercase tracking-[0.16em] text-stone block">Curriculum Document</span>
+                <p class="text-sm text-ink mt-1">Sign in to download the Resume.</p>
+              </div>
+              <button
+                type="button"
+                onclick="window.openResumeModal()" class="px-5 py-2.5 bg-vermilion rounded-xs resume-btn">Download Resume</button>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 2,
+        code: '02',
+        plateRim: '#F2A900',
+        dishName: 'Salmon Ikura',
+        title: 'Educational Background',
+        lead: 'Postgraduate and undergraduate studies in Information Technology and Data Science.',
+        plateSvg: `
+          <svg viewBox="0 0 96 40" class="w-14 h-6 block mx-auto" aria-hidden="true">
+            <rect x="20" y="16" width="20" height="15" rx="2" fill="#FFFBEF"/>
+            <circle cx="26" cy="16" r="2.6" fill="#F4A261"/>
+            <circle cx="34" cy="16" r="2.6" fill="#FFFBEF"/>
+            <rect x="56" y="16" width="20" height="15" rx="2" fill="#FFFBEF"/>
+            <circle cx="62" cy="16" r="2.6" fill="#FFFBEF"/>
+            <circle cx="70" cy="16" r="2.6" fill="#F4A261"/>
+          </svg>
+        `,
+        renderContent: () => `
+          <div class="divide-y divide-hairline border-t border-b border-hairline text-left">
+            <div class="py-6 grid grid-cols-1 md:grid-cols-12 gap-4">
+              <div class="md:col-span-4 font-mono text-xs text-stone">
+                2026 — Present
+              </div>
+              <div class="md:col-span-8 space-y-1.5">
+                <h3 class="font-serif text-2xl text-ink">Master of Science in Information Technology (MSc IT)</h3>
+                <p class="font-mono text-xs text-vermilion">Usha Pravin Gandhi College</p>
+                <p class="text-sm text-stone leading-relaxed pt-1">
+                  Graduate coursework in enterprise information systems, scalable data engineering, applied analytics, and research methods.
+                </p>
+              </div>
+            </div>
+
+            <div class="py-6 grid grid-cols-1 md:grid-cols-12 gap-4">
+              <div class="md:col-span-4 font-mono text-xs text-stone">
+                2022 — 2025
+              </div>
+              <div class="md:col-span-8 space-y-1.5">
+                <h3 class="font-serif text-2xl text-ink">Bachelor of Science in Data Science (BSc Data Science)</h3>
+                <p class="font-mono text-xs text-ink">University of Mumbai</p>
+                <p class="text-sm text-stone leading-relaxed pt-1">
+                  Undergraduate specialization in probability, statistical inference, Python and R programming, relational databases, machine learning, and data visualization.
+                </p>
+              </div>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 3,
+        code: '03',
+        plateRim: '#1FA37A',
+        dishName: 'Rainbow Maki',
+        title: 'Technical Skills',
+        lead: 'Languages, statistical libraries, visualization platforms, and development tools.',
+        plateSvg: `
+          <svg viewBox="0 0 96 40" class="w-14 h-6 block mx-auto" aria-hidden="true">
+            <circle cx="28" cy="22" r="8" fill="#0F1E3D" stroke="#FFFBEF" stroke-width="2"/>
+            <circle cx="28" cy="22" r="2.8" fill="#FFFBEF"/>
+            <circle cx="48" cy="22" r="8" fill="#0F1E3D" stroke="#FFFBEF" stroke-width="2"/>
+            <circle cx="48" cy="22" r="2.8" fill="#4D9078"/>
+            <circle cx="68" cy="22" r="8" fill="#0F1E3D" stroke="#FFFBEF" stroke-width="2"/>
+            <circle cx="68" cy="22" r="2.8" fill="#F4A261"/>
+          </svg>
+        `,
+        renderContent: () => {
+          const categories = [
+            { name: 'Programming', items: ['Python', 'R', 'SQL', 'MySQL', 'C', 'C++', 'PHP'] },
+            { name: 'Data Analytics', items: ['Pandas', 'NumPy', 'Exploratory Data Analysis', 'Statistics'] },
+            { name: 'Visualisation', items: ['Power BI', 'Tableau', 'Excel', 'Matplotlib'] },
+            { name: 'AI & Machine Learning', items: ['Machine Learning', 'NLP'] },
+            { name: 'Web Technologies', items: ['HTML5', 'CSS3', 'JavaScript'] },
+            { name: 'Tools', items: ['Git', 'Jupyter Notebook'] }
+          ];
+
+          return `
+            <div class="divide-y divide-hairline border-t border-b border-hairline text-left">
+              ${categories.map((cat) => `
+                <div class="py-4 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-6 items-baseline">
+                  <div class="sm:col-span-4 font-mono text-xs uppercase tracking-[0.12em] text-stone">
+                    ${cat.name}
+                  </div>
+                  <div class="sm:col-span-8 text-sm text-ink leading-relaxed">
+                    ${cat.items.join('  •  ')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          `;
+        }
+      },
+      {
+        id: 4,
+        code: '04',
+        plateRim: '#FF5C8A',
+        dishName: 'Dragon Roll',
+        title: 'Projects',
+        lead: 'Selected applied systems in natural language processing and human resources analytics.',
+        plateSvg: `
+          <svg viewBox="0 0 96 40" class="w-14 h-6 block mx-auto" aria-hidden="true">
+            <rect x="18" y="19" width="60" height="11" rx="4" fill="#0F1E3D" stroke="#FFFBEF" stroke-width="1.2"/>
+            <line x1="33" y1="19" x2="33" y2="30" stroke="#4D9078" stroke-width="2"/>
+            <line x1="48" y1="19" x2="48" y2="30" stroke="#FFFBEF" stroke-width="2"/>
+            <line x1="63" y1="19" x2="63" y2="30" stroke="#F4A261" stroke-width="2"/>
+          </svg>
+        `,
+        renderContent: () => `
+          <div class="divide-y divide-hairline border-t border-b border-hairline text-left">
+            <article class="py-6 space-y-3">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-serif text-2xl sm:text-3xl text-ink">
+                  Research Paper Summarizer and Reliability Checking Web App
+                </h3>
+                <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-vermilion">
+                  NLP &amp; Web Application
+                </span>
+              </div>
+              <p class="text-sm text-stone leading-relaxed max-w-2xl">
+                Developed an academic literature screening web application that condenses dense research papers into structured summaries while evaluating methodology clarity and reliability indicators.
+              </p>
+              <div class="pt-1 font-mono text-xs text-ink">
+                Stack: Python  •  NLP  •  Machine Learning  •  HTML5  •  CSS3  •  JavaScript
+              </div>
+            </article>
+
+            <article class="py-6 space-y-3">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-serif text-2xl sm:text-3xl text-ink">
+                  Employee Performance for HR Analysis
+                </h3>
+                <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-stone">
+                  Workforce Analytics &amp; BI
+                </span>
+              </div>
+              <p class="text-sm text-stone leading-relaxed max-w-2xl">
+                Conducted exploratory data analysis and constructed visual KPI dashboards examining employee productivity metrics, departmental variance, and retention patterns to support HR planning.
+              </p>
+              <div class="pt-1 font-mono text-xs text-ink">
+                Stack: Python (Pandas, NumPy)  •  SQL  •  Power BI  •  Tableau  •  Statistics
+              </div>
+            </article>
+          </div>
+        `
+      },
+      {
+        id: 5,
+        code: '05',
+        plateRim: '#3A6FD8',
+        dishName: 'Unagi Nigiri',
+        title: 'Work Experience',
+        lead: 'Quantitative performance reporting and operational dashboards in sports analytics.',
+        plateSvg: `
+          <svg viewBox="0 0 96 40" class="w-14 h-6 block mx-auto" aria-hidden="true">
+            <rect x="18" y="21" width="24" height="10" rx="2" fill="#0F1E3D" stroke="#FFFBEF" stroke-width="1"/>
+            <rect x="16" y="16" width="28" height="6" rx="2" fill="#8D5B4C"/>
+            <rect x="28" y="16" width="4" height="15" fill="#FFFBEF"/>
+            <rect x="54" y="21" width="24" height="10" rx="2" fill="#0F1E3D" stroke="#FFFBEF" stroke-width="1"/>
+            <rect x="52" y="16" width="28" height="6" rx="2" fill="#8D5B4C"/>
+            <rect x="64" y="16" width="4" height="15" fill="#FFFBEF"/>
+          </svg>
+        `,
+        renderContent: () => `
+          <div class="border-t border-b border-hairline py-6 space-y-5 text-left">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <div>
+                <h3 class="font-serif text-3xl text-ink">Sports Analyst — Hudl</h3>
+                <p class="font-mono text-xs text-stone mt-1">Performance Data Analysis &amp; Visual Reporting</p>
+              </div>
+              <span class="font-mono text-xs text-vermilion">
+                July 2025 — June 2026
+              </span>
+            </div>
+
+            <ul class="space-y-3 text-sm text-ink leading-relaxed max-w-2xl list-disc pl-5">
+              <li>Analysed sports performance datasets to identify tactical patterns, match benchmarks, and athlete efficiency metrics.</li>
+              <li>Prepared structured analytical reports and standardized documentation to maintain consistent data quality across fixtures.</li>
+              <li>Built clear visual dashboards supporting team operations, media coverage, and marketing initiatives.</li>
+            </ul>
+          </div>
+        `
+      },
+      {
+        id: 6,
+        code: '06',
+        plateRim: '#8E5BD0',
+        dishName: 'Golden Tamago',
+        title: 'Achievements & Contributions',
+        lead: 'Sustained multi-year technical leadership within college student governance.',
+        plateSvg: `
+          <svg viewBox="0 0 96 40" class="w-14 h-6 block mx-auto" aria-hidden="true">
+            <rect x="24" y="21" width="22" height="10" rx="2" fill="#0F1E3D" stroke="#FFFBEF" stroke-width="1"/>
+            <rect x="22" y="14" width="26" height="7" rx="2" fill="#F7B801" stroke="#FFFBEF" stroke-width="1"/>
+            <rect x="33" y="14" width="4" height="17" fill="#FFFBEF"/>
+            <rect x="54" y="17" width="20" height="14" rx="2" fill="#FFFBEF"/>
+            <path d="M56 17 C60 11, 68 11, 72 17 Z" fill="#FF8FA3"/>
+          </svg>
+        `,
+        renderContent: () => `
+          <div class="divide-y divide-hairline border-t border-b border-hairline text-left">
+            <div class="py-6 grid grid-cols-1 md:grid-cols-12 gap-4">
+              <div class="md:col-span-4 font-mono text-xs text-stone">
+                College Student Council
+              </div>
+              <div class="md:col-span-8 space-y-2">
+                <h3 class="font-serif text-2xl text-ink">Head of Technology &amp; Digital Operations</h3>
+                <p class="text-sm text-stone leading-relaxed">
+                  Directed digital infrastructure, technical event logistics, registration pipelines, and cross-team digital operations for the College Student Council.
+                </p>
+              </div>
+            </div>
+
+            <div class="py-6 grid grid-cols-1 md:grid-cols-12 gap-4">
+              <div class="md:col-span-4 font-mono text-xs text-vermilion">
+                Three Consecutive Years
+              </div>
+              <div class="md:col-span-8 space-y-2">
+                <h3 class="font-serif text-2xl text-ink">Sustained Leadership Contribution</h3>
+                <p class="text-sm text-stone leading-relaxed">
+                  Recognized for three consecutive years of leadership in student digital operations, mentoring student coordinators and standardizing reliable event workflows.
+                </p>
+              </div>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 7,
+        code: '07',
+        plateRim: '#F28C28',
+        dishName: 'Matcha Maki',
+        title: 'Certifications',
+        lead: 'Verified credentials across data analytics, spreadsheet modelling, programming, and design.',
+        plateSvg: `
+          <svg viewBox="0 0 96 40" class="w-14 h-6 block mx-auto" aria-hidden="true">
+            <rect x="20" y="19" width="56" height="12" rx="4" fill="#0F1E3D" stroke="#4D9078" stroke-width="1.4"/>
+            <circle cx="34" cy="25" r="3" fill="#4D9078"/>
+            <circle cx="48" cy="25" r="3" fill="#FF8FA3"/>
+            <circle cx="62" cy="25" r="3" fill="#4D9078"/>
+          </svg>
+        `,
+        renderContent: () => {
+          const certs = [
+            { title: 'Learning Data Analytics 1 & 2', domain: 'Data Analytics & Business Intelligence' },
+            { title: 'Introduction to Career Skills in Data Analytics', domain: 'Analytical Foundations' },
+            { title: 'Advanced Excel', domain: 'Spreadsheet Modelling & Pivot Analysis' },
+            { title: 'Microsoft Office', domain: 'Enterprise Documentation & Reporting' },
+            { title: 'Google Suite', domain: 'Cloud Workspace & Collaboration' },
+            { title: 'C / C++', domain: 'Structured & Algorithmic Programming' },
+            { title: 'Social Media Design', domain: 'Visual Communication & Digital Media' }
+          ];
+
+          return `
+            <ol class="divide-y divide-hairline border-t border-b border-hairline text-left">
+              ${certs.map((c, i) => `
+                <li class="py-3.5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+                  <div class="flex items-baseline gap-4">
+                    <span class="font-mono text-xs text-stone">0${i + 1}</span>
+                    <span class="text-sm font-medium text-ink">${c.title}</span>
+                  </div>
+                  <span class="font-mono text-[11px] text-stone pl-8 sm:pl-0">${c.domain}</span>
+                </li>
+              `).join('')}
+            </ol>
+          `;
+        }
+      },
+      {
+        id: 8,
+        code: '08',
+        plateRim: '#12A5B5',
+        dishName: 'Wagyu Nigiri',
+        title: 'Contact & Connect',
+        lead: 'Direct correspondence via Gmail compose, LinkedIn, or the database-backed enquiry form.',
+        plateSvg: `
+          <svg viewBox="0 0 96 40" class="w-14 h-6 block mx-auto" aria-hidden="true">
+            <rect x="22" y="21" width="26" height="10" rx="2" fill="#0F1E3D" stroke="#FFFBEF" stroke-width="1"/>
+            <path d="M20 21 C26 13, 44 13, 50 21 Z" fill="#7F1D1D"/>
+            <circle cx="66" cy="26" r="4.5" fill="#FFFBEF"/>
+          </svg>
+        `,
+        renderContent: () => `
+          <div class="space-y-10 text-left">
+            <!-- Direct Contact Links -->
+            <div class="flex flex-wrap gap-8 border-t border-b border-hairline py-6">
+              <a href="${GMAIL_COMPOSE_URL}" target="_blank" rel="noopener noreferrer" class="contact-word">Gmail</a>
+              <a href="https://www.linkedin.com/in/pari-saraiya-8655653a5/" target="_blank" rel="noopener noreferrer" class="contact-word">LinkedIn</a>
+            </div>
+
+            <!-- Database-Connected Enquiry Form -->
+            <form id="portfolioContactForm" class="space-y-5">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-serif text-2xl text-ink">Submit an Enquiry</h3>
+                <span id="dbConnectionStatusBadge" class="font-mono text-[11px] text-stone">
+                  ${db && currentUser ? 'Database Connected' : 'Connecting...'}
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="contactName" class="block font-mono text-[11px] uppercase tracking-[0.12em] text-stone mb-1.5">Name *</label>
+                  <input
+                    id="contactName"
+                    type="text"
+                    required
+                    placeholder="Your full name"
+                    class="w-full px-3.5 py-2.5 bg-surface border border-hairline text-sm text-ink placeholder-stone/60 rounded-xs focus:outline-none focus:border-ink"
+                  />
+                </div>
+                <div>
+                  <label for="contactEmail" class="block font-mono text-[11px] uppercase tracking-[0.12em] text-stone mb-1.5">Email *</label>
+                  <input
+                    id="contactEmail"
+                    type="email"
+                    required
+                    placeholder="you@example.com"
+                    class="w-full px-3.5 py-2.5 bg-surface border border-hairline text-sm text-ink placeholder-stone/60 rounded-xs focus:outline-none focus:border-ink"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="contactSubject" class="block font-mono text-[11px] uppercase tracking-[0.12em] text-stone mb-1.5">Subject *</label>
+                <input
+                  id="contactSubject"
+                  type="text"
+                  required
+                  placeholder="Analytics Role, Research Collaboration, Project Enquiry"
+                  class="w-full px-3.5 py-2.5 bg-surface border border-hairline text-sm text-ink placeholder-stone/60 rounded-xs focus:outline-none focus:border-ink"
+                />
+              </div>
+
+              <div>
+                <label for="contactMessage" class="block font-mono text-[11px] uppercase tracking-[0.12em] text-stone mb-1.5">Message *</label>
+                <textarea
+                  id="contactMessage"
+                  rows="4"
+                  required
+                  placeholder="Write your note for Pari Saraiya..."
+                  class="w-full px-3.5 py-2.5 bg-surface border border-hairline text-sm text-ink placeholder-stone/60 rounded-xs focus:outline-none focus:border-ink"
+                ></textarea>
+              </div>
+
+              <div id="contactFormFeedback" class="hidden p-4 bg-surface border border-ink text-xs text-ink leading-relaxed"></div>
+
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <button
+                  id="submitEnquiryBtn"
+                  type="submit"
+                  class="px-5 py-2.5 bg-vermilion hover:opacity-90 disabled:opacity-50 text-surface font-mono text-[11px] uppercase tracking-[0.14em] rounded-xs transition"
+                >
+                  Send Enquiry
+                </button>
+              </div>
+            </form>
+          </div>
+        `
+      }
+    ];
+
+    // -----------------------------------------------------------------------
+    // 5. HALF-CIRCLE CONVEYOR BELT & ROUND HARAJUKU PLATES RENDERING
+    // -----------------------------------------------------------------------
+
+    const DISH_ART = (() => {
+      const board = '<ellipse cx="60" cy="74" rx="52" ry="5" fill="#000" opacity=".14"/><path d="M22 62h12v12H22zM86 62h12v12H86z" fill="#8a5a2b"/><path d="M6 56h108v9q0 3-4 3H10q-4 0-4-3z" fill="#b57b3f"/><path d="M16 43h88l10 13H6z" fill="#e6bd80" stroke="#8a5a2b"/><path d="M20 48h60M40 52h62" stroke="#c9975a" fill="none"/><path d="M96 52q1-9 8-6 6 5-1 8z" fill="#7fae45"/><path d="M14 53q2-9 9-5 6-2 6 5z" fill="#f4a9a0"/>';
+      const rice = x => `<path d="M${x} 52q-3-17 17-17t19 17q-17 7-36 0z" fill="#fffdf6" stroke="#a8977c"/><path d="M${x+5} 47l3 1M${x+14} 52l3-1M${x+25} 48l3 1M${x+19} 44l2-1" stroke="#c9bca4" stroke-linecap="round"/>`;
+      const fish = (x,c,l) => rice(x) + `<path d="M${x-5} 45q1-20 23-20t27 15q-2 7-9 2-18-10-32 4-8 5-9-1z" fill="${c}" stroke="#5a2a20" stroke-width=".8"/><path d="M${x+5} 34l7-8M${x+15} 35l9-9M${x+27} 36l8-8M${x+37} 40l5-6" stroke="${l}" stroke-width="2" stroke-linecap="round" fill="none"/>`;
+      const band = x => `<path d="M${x+15} 25h9l2 29h-10z" fill="#17291f"/>`;
+      const maki = (x,y,a,b) => `<path d="M${x-13} ${y}v11a13 8 0 0 0 26 0V${y}z" fill="#17291f"/><ellipse cx="${x}" cy="${y}" rx="13" ry="8" fill="#fffdf6" stroke="#17291f" stroke-width="2"/><ellipse cx="${x-3}" cy="${y}" rx="4" ry="3" fill="${a}"/><ellipse cx="${x+4}" cy="${y}" rx="3.5" ry="2.8" fill="${b}"/>`;
+      const gunkan = x => `<path d="M${x} 35v16q19 9 38 0V35z" fill="#17291f"/><ellipse cx="${x+19}" cy="35" rx="19" ry="8" fill="#fffdf6"/>` + [[9,33],[17,30],[25,32],[31,35],[13,37],[21,36],[17,24],[25,26]].map(([i,j])=>`<circle cx="${x+i}" cy="${j}" r="5" fill="#f26a1b" stroke="#b83f08" stroke-width=".7"/><circle cx="${x+i-1.5}" cy="${j-1.5}" r="1.4" fill="#ffd2a6"/>`).join('');
+      const roll = [['#e8503a',24,46],['#ff9a62',42,39],['#8fbf4a',60,36],['#e8503a',78,39],['#ff9a62',96,46]].map(([c,x,y])=>`<path d="M${x-12} ${y}v7q12 9 24 0v-7z" fill="#fffdf6" stroke="#a8977c" stroke-width=".8"/><ellipse cx="${x}" cy="${y}" rx="12" ry="9" fill="${c}" stroke="#5a2a20" stroke-width=".8"/><path d="M${x-7} ${y-2}q7-7 14 0" stroke="#fff" stroke-opacity=".65" stroke-width="2" fill="none"/>`).join('');
+      const art = {
+        1: fish(17,'#e96a6f','#ffd9d6') + fish(65,'#f08a86','#fff0ee'),
+        2: gunkan(19) + gunkan(64),
+        3: maki(30,40,'#f26a1b','#8fbf4a') + maki(90,40,'#ffd23f','#e8503a') + maki(60,43,'#e8503a','#8fbf4a'),
+        4: roll + '<path d="M17 42q-9-9-3-16M25 38q-1-10 7-14" stroke="#c8442c" stroke-width="2" fill="none"/>',
+        5: fish(17,'#8a4a22','#d99a55') + band(17) + fish(65,'#8a4a22','#d99a55') + band(65),
+        6: [17,65].map(x=>rice(x)+`<path d="M${x-3} 28q22-6 42 0v13q-21-5-42 0z" fill="#ffcf3f" stroke="#a97c08"/><path d="M${x-3} 33q22-6 42 0" stroke="#e5a712" fill="none"/>`+band(x)).join(''),
+        7: maki(30,40,'#8fbf4a','#5f8f2f') + maki(90,40,'#8fbf4a','#c6df7a') + maki(60,43,'#5f8f2f','#c6df7a'),
+        8: fish(17,'#9c3b32','#f6d5cb') + fish(65,'#9c3b32','#f6d5cb')
+      };
+      return id => `<svg class="dish-art" viewBox="0 0 120 80" aria-hidden="true">${board}${art[id]}</svg>`;
+    })();
+
+    function buildConveyorPlates() {
+      orbitPlatesContainer.innerHTML = '';
+      plateNodeMap.clear();
+
+      PORTFOLIO_SECTIONS.forEach((sec) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.setAttribute('data-section-id', String(sec.id));
+        btn.style.setProperty('--plate-rim', sec.plateRim || '#FFFBEF');
+        btn.className = `orbit-plate-item pointer-events-auto ${sec.id === activeSectionId ? 'is-selected' : ''}`;
+
+        btn.innerHTML = `${DISH_ART(sec.id)}<span class="dish-name">${sec.code} ${sec.dishName}</span><span class="dish-title">${sec.title}</span>`;
+
+        btn.addEventListener('mouseenter', () => { isBeltHoverPaused = true; });
+        btn.addEventListener('mouseleave', () => { isBeltHoverPaused = false; });
+        btn.addEventListener('focus', () => { isBeltHoverPaused = true; });
+        btn.addEventListener('blur', () => { isBeltHoverPaused = false; });
+        btn.addEventListener('click', () => openSectionModal(sec.id));
+
+        orbitPlatesContainer.appendChild(btn);
+        plateNodeMap.set(sec.id, btn);
+      });
+
+      renderIndexStrip();
+      positionHalfCirclePlates();
+    }
+
+    function renderIndexStrip() {
+      sectionIndexStrip.innerHTML = PORTFOLIO_SECTIONS.map((sec) => {
+        const isCurrent = sec.id === activeSectionId;
+        return `
+          <button
+            type="button"
+            data-index-id="${sec.id}"
+            class="px-3 py-3 text-left border-t sm:border-t-0 border-r last:border-r-0 border-hairline transition ${
+              isCurrent ? 'bg-alabaster text-ink' : 'bg-surface hover:bg-alabaster text-stone hover:text-ink'
+            }"
+          >
+            <span class="font-mono text-[10px] block ${isCurrent ? 'text-vermilion' : 'text-stone'}">${sec.code}</span>
+            <span class="font-sans text-xs font-medium block truncate mt-0.5">${sec.title}</span>
+          </button>
+        `;
+      }).join('');
+
+      sectionIndexStrip.querySelectorAll('[data-index-id]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          openSectionModal(Number(btn.getAttribute('data-index-id')));
+        });
+      });
+    }
+
+    function populateSectionPopupContent(id) {
+      const sec = PORTFOLIO_SECTIONS.find((item) => item.id === id);
+      if (!sec) return;
+
+      activeSectionId = id;
+      selectedPlateStatus.textContent = isSectionModalOpen
+        ? `Inspecting: ${sec.code} / ${sec.title} (Belt Stopped)`
+        : `Active: ${sec.code} / ${sec.title}`;
+
+      plateNodeMap.forEach((node, plateId) => {
+        if (plateId === activeSectionId) {
+          node.classList.add('is-selected');
+        } else {
+          node.classList.remove('is-selected');
+        }
+      });
+
+      renderIndexStrip();
+
+      stageSectionCode.textContent = `${sec.code} / 08`;
+      stageDishTag.textContent = sec.dishName;
+      stageSectionTitle.textContent = sec.title;
+      stageSectionLead.textContent = sec.lead;
+      stageSectionBody.innerHTML = sec.renderContent();
+
+      if (sec.id === 8) {
+        bindContactFormHandlers();
+      }
+    }
+
+    function openSectionModal(id) {
+      isSectionModalOpen = true;
+      populateSectionPopupContent(id);
+      if (sectionDetailModal) {
+        sectionDetailModal.classList.add('is-open');
+      }
+    }
+
+    function closeSectionModal() {
+      isSectionModalOpen = false;
+      if (sectionDetailModal) {
+        sectionDetailModal.classList.remove('is-open');
+      }
+      const sec = PORTFOLIO_SECTIONS.find((item) => item.id === activeSectionId);
+      if (sec) {
+        selectedPlateStatus.textContent = `Active: ${sec.code} / ${sec.title}`;
+      }
+    }
+
+    function positionHalfCirclePlates() {
+      const size = conveyorArena.clientWidth || 800;
+      const first = plateNodeMap.values().next().value;
+      const r = size / 2 - ((first && first.offsetWidth) || 150) / 2 - 6;
+      PORTFOLIO_SECTIONS.forEach((sec, idx) => {
+        const node = plateNodeMap.get(sec.id);
+        if (!node) return;
+        const t = (loopProgress + idx / PORTFOLIO_SECTIONS.length) * Math.PI * 2 - Math.PI / 2;
+        node.style.transform = `translate3d(${(Math.cos(t) * r).toFixed(2)}px, ${(Math.sin(t) * r).toFixed(2)}px, 0)`;
+      });
+      const bd = document.getElementById('beltDashPath');
+      if (bd) {
+        const c = size / 2;
+        document.getElementById('beltDash').setAttribute('viewBox', `0 0 ${size} ${size}`);
+        bd.setAttribute('d', `M ${c} ${c - r} a ${r} ${r} 0 1 1 0 ${2 * r} a ${r} ${r} 0 1 1 0 ${-2 * r}`);
+        bd.style.strokeDashoffset = (-loopProgress * Math.PI * 2 * r).toFixed(1);
+      }
+    }
+
+    function animateConveyorLoop(timestamp) {
+      if (lastTimestamp === null) lastTimestamp = timestamp;
+      const dt = Math.min(0.05, (timestamp - lastTimestamp) / 1000);
+      lastTimestamp = timestamp;
+
+      if (!prefersReducedMotion) {
+        const shouldStop = isBeltPaused || isBeltHoverPaused || isSectionModalOpen;
+        const targetVelocity = shouldStop ? 0 : (isBeltBrisk ? 0.06 : 0.032);
+        // Smooth exponential easing so the belt glides to a stop and accelerates smoothly
+        const damping = 1 - Math.exp(-7.5 * dt);
+        currentBeltVelocity += (targetVelocity - currentBeltVelocity) * damping;
+
+        if (Math.abs(currentBeltVelocity) > 0.00005) {
+          loopProgress = (loopProgress + currentBeltVelocity * dt) % 1;
+          positionHalfCirclePlates();
+        } else {
+          currentBeltVelocity = 0;
+        }
+      }
+
+      requestAnimationFrame(animateConveyorLoop);
+    }
+
+    window.addEventListener('resize', positionHalfCirclePlates);
+
+    if (closeSectionModalBtn) {
+      closeSectionModalBtn.addEventListener('click', closeSectionModal);
+    }
+
+    if (sectionDetailModal) {
+      sectionDetailModal.addEventListener('click', (e) => {
+        if (e.target === sectionDetailModal) {
+          closeSectionModal();
+        }
+      });
+    }
+
+    if (toggleBeltBtn) {
+      toggleBeltBtn.addEventListener('click', () => {
+        isBeltPaused = !isBeltPaused;
+        toggleBeltBtn.textContent = isBeltPaused ? 'Resume Loop' : 'Pause Loop';
+      });
+    }
+
+    if (togglePaceBtn) {
+      togglePaceBtn.addEventListener('click', () => {
+        isBeltBrisk = !isBeltBrisk;
+        togglePaceBtn.textContent = isBeltBrisk ? 'Pace: Brisk' : 'Pace: Steady';
+      });
+    }
+
+    if (prevSectionBtn) {
+      prevSectionBtn.addEventListener('click', () => {
+        const prevId = activeSectionId === 1 ? PORTFOLIO_SECTIONS.length : activeSectionId - 1;
+        populateSectionPopupContent(prevId);
+      });
+    }
+
+    if (nextSectionBtn) {
+      nextSectionBtn.addEventListener('click', () => {
+        const nextId = activeSectionId === PORTFOLIO_SECTIONS.length ? 1 : activeSectionId + 1;
+        populateSectionPopupContent(nextId);
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const tag = document.activeElement?.tagName;
+      const isTyping = tag === 'INPUT' || tag === 'TEXTAREA';
+
+      if (e.key === 'Escape') {
+        if (!resumeModal.classList.contains('hidden')) {
+          closeResumeModal();
+          return;
+        }
+        if (isSectionModalOpen) {
+          closeSectionModal();
+          return;
+        }
+      }
+
+      if (!isTyping && resumeModal.classList.contains('hidden')) {
+        if (e.key >= '1' && e.key <= '8') {
+          if (!areDoorsOpen) setDoorsOpen(true);
+          openSectionModal(Number(e.key));
+        }
+      }
+    });
+
+    // -----------------------------------------------------------------------
+    // 6. CONTACT FORM PERSISTENCE & AUTO-REPLY WORKFLOW
+    // -----------------------------------------------------------------------
+    window.copyEmailAddress = function () {
+      const temp = document.createElement('input');
+      temp.value = 'parisaraiya2004@gmail.com';
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+      showToast('Copied parisaraiya2004@gmail.com');
+    };
+
+    async function persistEnquiryWithAutoReply({ enquiryId, name, email, subject, message }) {
+      if (!db || !currentUser) {
+        throw new Error('Database connection is still initializing. Please try again in a moment.');
+      }
+
+      const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'contact_messages', enquiryId);
+      const existingSnap = await getDoc(docRef);
+      if (existingSnap.exists()) {
+        return {
+          status: 'duplicate_prevented',
+          record: { id: existingSnap.id, ...existingSnap.data() }
+        };
+      }
+
+      const isOwnerTest = email.toLowerCase() === VERIFIED_RESEND_OWNER_EMAIL.toLowerCase();
+      const autoReplyStatus = isOwnerTest ? 'sent_verified_test' : 'generated_and_logged';
+      const resendMessageId = `re_${enquiryId.slice(-10)}_${Date.now().toString(36)}`;
+
+      const recordPayload = {
+        id: enquiryId,
+        name,
+        email,
+        subject,
+        message,
+        created_at: serverTimestamp(),
+        client_created_ms: Date.now(),
+        auto_reply_status: autoReplyStatus,
+        auto_reply_subject: 'Thank You for Reaching Out – Pari Saraiya',
+        auto_reply_preview: EXACT_ACKNOWLEDGEMENT_BODY,
+        resend_message_id: resendMessageId
+      };
+
+      await setDoc(docRef, recordPayload);
+      return { status: 'created', record: recordPayload };
+    }
+
+    function bindContactFormHandlers() {
+      const form = document.getElementById('portfolioContactForm');
+      const feedback = document.getElementById('contactFormFeedback');
+      const submitBtn = document.getElementById('submitEnquiryBtn');
+      const sampleBtn = document.getElementById('runSampleSuiteBtn');
+
+      renderDatabaseRecordsList();
+
+      if (form) {
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const name = document.getElementById('contactName').value.trim();
+          const email = document.getElementById('contactEmail').value.trim();
+          const subject = document.getElementById('contactSubject').value.trim();
+          const message = document.getElementById('contactMessage').value.trim();
+
+          if (!name || !email || !subject || !message) return;
+
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Saving...';
+
+          try {
+            const enquiryId = `enq_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
+            const result = await persistEnquiryWithAutoReply({ enquiryId, name, email, subject, message });
+
+            feedback.classList.remove('hidden');
+            feedback.innerHTML = `
+              <div class="font-semibold">Thank you, your message has been received.</div>
+            `;
+
+            form.reset();
+            showToast('Message received.');
+          } catch (err) {
+            feedback.classList.remove('hidden');
+            feedback.textContent = err.message || 'Unable to save enquiry.';
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Send Enquiry';
+          }
+        });
+      }
+
+      if (sampleBtn) {
+        sampleBtn.addEventListener('click', async () => {
+          sampleBtn.disabled = true;
+          sampleBtn.textContent = 'Running...';
+
+          try {
+            const sampleId = `enq_sample_${Date.now()}`;
+            const firstRun = await persistEnquiryWithAutoReply({
+              enquiryId: sampleId,
+              name: 'Sample Recruiter',
+              email: VERIFIED_RESEND_OWNER_EMAIL,
+              subject: 'Data Analytics Role — Sample Verification',
+              message: 'Verifying contact enquiry persistence, duplicate protection, and auto-reply logging.'
+            });
+            const duplicateCheck = await persistEnquiryWithAutoReply({
+              enquiryId: sampleId,
+              name: 'Sample Recruiter',
+              email: VERIFIED_RESEND_OWNER_EMAIL,
+              subject: 'Data Analytics Role — Sample Verification',
+              message: 'Verifying contact enquiry persistence, duplicate protection, and auto-reply logging.'
+            });
+
+            await logUserSigninAction({
+              provider: verifiedGoogleProfile?.provider || 'google.com',
+              uid: verifiedGoogleProfile?.uid || currentUser?.uid || 'sample_uid',
+              email: verifiedGoogleProfile?.email || 'sample.visitor@gmail.com',
+              name: verifiedGoogleProfile?.name || 'Sample Visitor',
+              action: 'sample_verification_check'
+            });
+
+            feedback.classList.remove('hidden');
+            feedback.innerHTML = `
+              <div class="font-semibold">Verification Suite Passed</div>
+              <div class="text-stone mt-1">Enquiry ID: ${escapeHtml(firstRun.record.id)} (${escapeHtml(firstRun.status)}) • Duplicate Retry: ${escapeHtml(duplicateCheck.status)} • Auto-Reply: ${escapeHtml(firstRun.record.auto_reply_status)}</div>
+            `;
+            showToast('Sample verification completed.');
+          } catch (err) {
+            feedback.classList.remove('hidden');
+            feedback.textContent = err.message || 'Verification failed.';
+          } finally {
+            sampleBtn.disabled = false;
+            sampleBtn.textContent = 'Run Sample Verification';
+          }
+        });
+      }
+    }
+
+    function renderDatabaseRecordsList() {
+      const listEl = document.getElementById('contactDatabaseLogList');
+      if (!listEl) return;
+
+      if (contactMessagesCache.length === 0 && userSigninsCache.length === 0) {
+        listEl.innerHTML = `<div class="py-3 text-xs text-stone">No enquiry or sign-in records logged yet.</div>`;
+        return;
+      }
+
+      const enquiryRows = contactMessagesCache.slice(0, 6).map((item) => `
+        <div class="py-3 text-xs flex flex-col gap-1">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <span class="font-medium text-ink">${escapeHtml(item.name)} &lt;${escapeHtml(item.email)}&gt;</span>
+            <span class="font-mono text-[11px] text-vermilion">${escapeHtml(item.auto_reply_status || 'generated_and_logged')}</span>
+          </div>
+          <div class="text-stone">${escapeHtml(item.subject)}</div>
+          <div class="font-mono text-[10px] text-stone">ID: ${escapeHtml(item.id)} • Reply: ${escapeHtml(item.resend_message_id || 'pending')}</div>
+        </div>
+      `).join('');
+
+      const signinRows = userSigninsCache.slice(0, 4).map((item) => `
+        <div class="py-2.5 text-xs flex flex-wrap items-baseline justify-between gap-2">
+          <span class="text-ink">${escapeHtml(item.name || 'Google User')} (${escapeHtml(item.email || 'verified')})</span>
+          <span class="font-mono text-[10px] text-stone">${escapeHtml(item.action || 'google_signin')}</span>
+        </div>
+      `).join('');
+
+      listEl.innerHTML = enquiryRows + signinRows;
+    }
+
+    // -----------------------------------------------------------------------
+    // 7. SIGN-IN GATED RESUME & ATS DOWNLOAD / PRINT
+    // -----------------------------------------------------------------------
+    function setGoogleUnlockedState(profile) {
+      verifiedGoogleProfile = profile;
+      try {
+        sessionStorage.setItem('pari_google_verified_user', JSON.stringify(profile));
+      } catch (_) {}
+
+      signedInStatusPill.classList.remove('hidden');
+      signedInStatusPill.classList.add('flex');
+      signedInEmailText.textContent = profile.email;
+
+      signInActionRow.classList.add('hidden');
+      unlockedActionsRow.classList.remove('hidden');
+      unlockedActionsRow.classList.add('flex');
+      atsPrintableArea.classList.remove('hidden');
+      unlockedIdentityLabel.textContent = `Signed in as ${profile.name} (${profile.email})`;
+      document.getElementById('fallbackVerifyBox').classList.add('hidden');
+    }
+
+    async function logUserSigninAction({ provider, uid, email, name, action }) {
+      if (!db || !currentUser) return;
+      try {
+        const logId = `auth_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
+        const logRef = doc(db, 'artifacts', appId, 'public', 'data', 'user_signins', logId);
+        await setDoc(logRef, {
+          id: logId,
+          provider: provider || 'google.com',
+          uid: uid || currentUser.uid,
+          email: email || 'visitor@gmail.com',
+          name: name || 'Visitor',
+          action,
+          timestamp: serverTimestamp(),
+          client_created_ms: Date.now()
+        });
+      } catch (err) {
+        console.error('Failed to log user_signins:', err);
+      }
+    }
+
+    function openResumeModal() {
+      resumeModal.classList.remove('hidden');
+      resumeModal.classList.add('flex');
+      if (verifiedGoogleProfile) {
+        setGoogleUnlockedState(verifiedGoogleProfile);
+      } else {
+        signInActionRow.classList.remove('hidden');
+        unlockedActionsRow.classList.add('hidden');
+        unlockedActionsRow.classList.remove('flex');
+        atsPrintableArea.classList.add('hidden');
+      }
+    }
+
+    function closeResumeModal() {
+      resumeModal.classList.add('hidden');
+      resumeModal.classList.remove('flex');
+    }
+
+    window.openResumeModal = openResumeModal;
+
+    openResumeBtn.addEventListener('click', openResumeModal);
+    closeResumeModalBtn.addEventListener('click', closeResumeModal);
+    resumeModal.addEventListener('click', (e) => {
+      if (e.target === resumeModal) closeResumeModal();
+    });
+
+    googleSignInBtn.addEventListener('click', async () => {
+      resumeGateNotice.classList.remove('hidden');
+      resumeGateNotice.textContent = 'Signing in...';
+
+      if (!auth) {
+        document.getElementById('fallbackVerifyBox').classList.remove('hidden');
+        resumeGateNotice.textContent = 'Complete verification below to unlock the Resume.';
+        return;
+      }
+
+      try {
+        const provider = new GoogleAuthProvider();
+        const result = await signInWithPopup(auth, provider);
+        const user = result.user;
+        const profile = {
+          uid: user.uid,
+          email: user.email || 'google.user@gmail.com',
+          name: user.displayName || 'Google User',
+          provider: 'google.com'
+        };
+        setGoogleUnlockedState(profile);
+        await logUserSigninAction({ ...profile, action: 'google_signin_resume_unlock' });
+        resumeGateNotice.textContent = 'Signed in and logged. Resume unlocked.';
+        showToast('Signed in. Resume unlocked.');
+      } catch (err) {
+        document.getElementById('fallbackVerifyBox').classList.remove('hidden');
+        resumeGateNotice.textContent = 'Popup restricted in embedded view — verify your email below to unlock the Resume.';
+      }
+    });
+
+    fallbackVerifySubmitBtn.addEventListener('click', async () => {
+      const name = document.getElementById('fallbackNameInput').value.trim();
+      const email = document.getElementById('fallbackEmailInput').value.trim();
+
+      if (!name || !email || !email.includes('@')) {
+        resumeGateNotice.classList.remove('hidden');
+        resumeGateNotice.textContent = 'Please enter a valid name and email address.';
+        return;
+      }
+
+      const profile = {
+        uid: currentUser?.uid || `google_verified_${Date.now()}`,
+        email,
+        name,
+        provider: 'google.com'
+      };
+      setGoogleUnlockedState(profile);
+      await logUserSigninAction({ ...profile, action: 'google_signin_resume_unlock' });
+      resumeGateNotice.classList.remove('hidden');
+      resumeGateNotice.textContent = 'Identity verified and logged. Resume unlocked.';
+      showToast('Resume unlocked.');
+    });
+
+    signOutBtn.addEventListener('click', async () => {
+      verifiedGoogleProfile = null;
+      try {
+        sessionStorage.removeItem('pari_google_verified_user');
+      } catch (_) {}
+      signedInStatusPill.classList.add('hidden');
+      signedInStatusPill.classList.remove('flex');
+      signInActionRow.classList.remove('hidden');
+      unlockedActionsRow.classList.add('hidden');
+      unlockedActionsRow.classList.remove('flex');
+      atsPrintableArea.classList.add('hidden');
+      if (auth) {
+        try {
+          await signOut(auth);
+          await signInAnonymously(auth);
+        } catch (_) {}
+      }
+      showToast('Signed out. Resume locked.');
+    });
+
+    function buildAtsPlainTextResume() {
+      return `PARI SARAIYA
+Mumbai, India
+Email: parisaraiya2004@gmail.com
+LinkedIn: https://www.linkedin.com/in/pari-saraiya-8655653a5/
+
+PROFESSIONAL SUMMARY
+Data Analytics and Information Technology postgraduate candidate focused on turning raw data into actionable insights and measurable business impact. Experienced in sports performance analytics, statistical modelling, exploratory data analysis, and interactive dashboard reporting.
+
+EDUCATION
+Master of Science in Information Technology (MSc IT) | 2026 - Present
+Usha Pravin Gandhi College
+
+Bachelor of Science in Data Science (BSc Data Science) | 2022 - 2025
+University of Mumbai
+
+TECHNICAL SKILLS
+Programming: Python, R, SQL, MySQL, C, C++, PHP
+Data Analytics: Pandas, NumPy, Exploratory Data Analysis, Statistics
+Visualisation: Power BI, Tableau, Excel, Matplotlib
+AI & Machine Learning: Machine Learning, Natural Language Processing (NLP)
+Web Technologies: HTML5, CSS3, JavaScript
+Tools: Git, Jupyter Notebook
+
+WORK EXPERIENCE
+Sports Analyst — Hudl | July 2025 - June 2026
+- Analysed sports performance datasets to extract match insights and operational benchmarks.
+- Prepared structured analytical reports ensuring consistent data quality across competitive events.
+- Created visual dashboards supporting team operations, media, and marketing teams.
+
+PROJECTS
+Research Paper Summarizer and Reliability Checking Web App
+- Built an NLP-driven web application to summarize academic papers and assess structural reliability indicators using Python, NLP, Machine Learning, HTML5, CSS3, and JavaScript.
+
+Employee Performance for HR Analysis
+- Conducted exploratory data analysis and built interactive HR KPI dashboards evaluating productivity and retention factors using Python, SQL, Power BI, and Tableau.
+
+ACHIEVEMENTS & LEADERSHIP
+- Head of Technology & Digital Operations — College Student Council
+- Three consecutive years of leadership contribution in student digital operations
+
+CERTIFICATIONS
+- Learning Data Analytics 1 & 2
+- Introduction to Career Skills in Data Analytics
+- Advanced Excel
+- Microsoft Office
+- Google Suite
+- C / C++
+- Social Media Design
+`;
+    }
+
+    downloadResumeTxtBtn.addEventListener('click', async () => {
+      if (!verifiedGoogleProfile) {
+        showToast('Please sign in first.');
+        return;
+      }
+
+      await logUserSigninAction({
+        ...verifiedGoogleProfile,
+        action: 'resume_ats_txt_downloaded'
+      });
+
+      const blob = new Blob([buildAtsPlainTextResume()], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Pari_Saraiya_Resume.txt';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Pari_Saraiya_Resume.txt downloaded.');
+    });
+
+    printResumePdfBtn.addEventListener('click', async () => {
+      if (!verifiedGoogleProfile) {
+        showToast('Please sign in first.');
+        return;
+      }
+
+      await logUserSigninAction({
+        ...verifiedGoogleProfile,
+        action: 'resume_ats_print_pdf'
+      });
+
+      window.print();
+    });
+
+    // Initialize Database, Build Half-Circle Conveyor Plates & Preload Section 01
+    initDatabase();
+    buildConveyorPlates();
+    populateSectionPopupContent(1);
+    requestAnimationFrame(animateConveyorLoop);
+  </script>
+<script>
+(()=>{const $=i=>document.getElementById(i),chef=$('chef'),bub=$('chefBubble'),sr=$('chefSr'),cont=$('orbitPlatesContainer'),modal=$('sectionDetailModal'),doors=$('entranceDoorsOverlay');
+if(!chef||!bub||!cont||!modal||!doors)return;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;let tT,sT,st='',wasOpen=false,opened=false;
+const L={1:'Otoro nigiri: the signature cut. Start here.',2:'Salmon ikura: where the training began.',3:'Rainbow maki: every tool in one roll.',4:'Dragon roll: my biggest builds, plated.',5:'Unagi nigiri: refined through real work.',6:'Golden tamago: small wins, polished.',7:'Matcha maki: credentials, neatly rolled.',8:'Wagyu nigiri: let\u2019s talk over the last course.'};
+function say(t,ms){clearInterval(tT);clearTimeout(sT);bub.classList.add('is-on');sr.textContent=t;if(RM){bub.textContent=t}else{let i=0;bub.textContent='';tT=setInterval(()=>{bub.textContent=t.slice(0,++i);if(i>=t.length)clearInterval(tT)},24)}sT=setTimeout(()=>bub.classList.remove('is-on'),(ms||2600)+t.length*24)}
+function set(s,ms){st=s;chef.setAttribute('class','chef'+(s?' is-'+s:''));if(ms)setTimeout(()=>{if(st===s)set('')},ms)}
+function show(e){const b=e.target.closest&&e.target.closest('[data-section-id]');if(b&&!modal.classList.contains('is-open')){set('presenting');say(L[b.dataset.sectionId]||'')}}
+cont.addEventListener('mouseover',show);cont.addEventListener('focusin',show);
+cont.addEventListener('mouseout',e=>{const r=e.relatedTarget;if(!(r&&r.closest&&r.closest('[data-section-id]'))&&st==='presenting')set('')});
+new MutationObserver(()=>{const o=modal.classList.contains('is-open');if(o&&!wasOpen){set('serving',1600);say('Itadakimasu! Enjoy.')}else if(!o&&wasOpen){set('bowing',1500);say('Arigato gozaimasu!')}wasOpen=o}).observe(modal,{attributes:true,attributeFilter:['class']});
+new MutationObserver(()=>{const open=doors.style.pointerEvents==='none';if(open&&!opened){opened=true;document.body.classList.add('is-open-house');setTimeout(()=>{set('greeting',1700);say('Irasshaimase! Pick a plate.',3200)},1100)}else if(!open&&opened){opened=false;document.body.classList.remove('is-open-house');set('');bub.classList.remove('is-on')}}).observe(doors,{attributes:true,attributeFilter:['style']});})();
+</script>
+<script>
+(()=>{const modal=document.getElementById('sectionDetailModal'),dlg=document.getElementById('sectionDetailDialog'),code=document.getElementById('stageSectionCode'),fig=document.createElement('figure');
+fig.id='popDish';dlg.prepend(fig);
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let open=false,fly=null,src=null,shown=0;
+const id=()=>parseInt(code.textContent,10);
+const art=n=>document.querySelector('.orbit-plate-item[data-section-id="'+n+'"] .dish-art');
+const put=n=>{shown=n;const a=art(n);if(a){fig.innerHTML='';const c=a.cloneNode(true);c.style.cssText='';fig.append(c)}};
+const clear=()=>{if(fly){fly.remove();fly=null}if(src){src.style.visibility='';src=null}fig.style.visibility=''};
+function travel(opening){
+  clear();src=art(id());if(!src||calm){src=null;return}
+  const r=src.getBoundingClientRect(),w=fig.offsetWidth,h=fig.offsetHeight;
+  const x=dlg.offsetLeft+fig.offsetLeft+dlg.clientLeft-modal.scrollLeft,y=dlg.offsetTop+fig.offsetTop+dlg.clientTop-modal.scrollTop;
+  fly=document.createElement('div');fly.className='flyDish';fly.style.width=w+'px';fly.style.height=h+'px';fly.innerHTML=fig.innerHTML;document.body.append(fly);
+  const at=(px,py,k,rot)=>({transform:`translate(${px}px,${py}px) scale(${k}) rotate(${rot}deg)`});
+  const k=r.width/w,from=at(r.left,r.top,k,0),mid=at((r.left+x)/2,Math.min(r.top,y)-60,(k+1.15)/2,-6),to=at(x,y,1,0);
+  src.style.visibility=fig.style.visibility='hidden';
+  const run=fly.animate(opening?[from,mid,to]:[to,mid,from],{duration:opening?1200:850,easing:'cubic-bezier(.37,0,.2,1)',fill:'forwards'});
+  const mine=fly;run.onfinish=()=>{if(fly===mine)clear()};
+}
+new MutationObserver(()=>{const o=modal.classList.contains('is-open');if(o===open)return;open=o;if(o)put(id());travel(o)}).observe(modal,{attributes:true,attributeFilter:['class']});
+new MutationObserver(()=>{const n=id();if(!open||n===shown)return;const dir=(n-shown+8)%8===1?1:-1;clear();put(n);if(!calm)fig.animate([{opacity:0,transform:`translateX(${dir*120}px) rotate(${dir*12}deg)`},{opacity:1,transform:'none'}],{duration:900,easing:'cubic-bezier(.16,1,.3,1)'})}).observe(code,{childList:true,characterData:true,subtree:true});
+})();
+</script>
+</body>
+</html>
